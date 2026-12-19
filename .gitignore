@@ -42,12 +42,8 @@ answergrade/backend/ai/finetune/
 # Training assets not needed to run the application
 ai-training-assets/
 
-# Handwritten training data
-handwritten_sets/
-
 # Database data
 answergrade/backend/pgdata/
 
 # Pilot / evaluation data (not needed to run the application)
-pilot/
 reference/

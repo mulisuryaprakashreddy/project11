@@ -1,0 +1,505 @@
+{
+ "word": {
+  "seconds": 3,
+  "rows": [
+   {
+    "n": "1",
+    "type": "mcq",
+    "marks": 1,
+    "correct": "B",
+    "points": [],
+    "or": null
+   },
+   {
+    "n": "2",
+    "type": "mcq",
+    "marks": 1,
+    "correct": "A",
+    "points": [],
+    "or": null
+   },
+   {
+    "n": "3",
+    "type": "mcq",
+    "marks": 1,
+    "correct": "C",
+    "points": [],
+    "or": null
+   },
+   {
+    "n": "4",
+    "type": "mcq",
+    "marks": 1,
+    "correct": "B",
+    "points": [],
+    "or": null
+   },
+   {
+    "n": "5",
+    "type": "mcq",
+    "marks": 1,
+    "correct": "A",
+    "points": [],
+    "or": null
+   },
+   {
+    "n": "6",
+    "type": "mcq",
+    "marks": 1,
+    "correct": "C",
+    "points": [],
+    "or": null
+   },
+   {
+    "n": "7",
+    "type": "mcq",
+    "marks": 1,
+    "correct": "A",
+    "points": [],
+    "or": null
+   },
+   {
+    "n": "8",
+    "type": "mcq",
+    "marks": 1,
+    "correct": "B",
+    "points": [],
+    "or": null
+   },
+   {
+    "n": "9",
+    "type": "written",
+    "marks": 1,
+    "correct": "",
+    "points": [
+     "1:family"
+    ],
+    "or": null
+   },
+   {
+    "n": "10",
+    "type": "written",
+    "marks": 1,
+    "correct": "",
+    "points": [
+     "1:socialisation"
+    ],
+    "or": null
+   },
+   {
+    "n": "11",
+    "type": "written",
+    "marks": 1,
+    "correct": "",
+    "points": [
+     "1:monogamy"
+    ],
+    "or": null
+   },
+   {
+    "n": "12",
+    "type": "written",
+    "marks": 1,
+    "correct": "",
+    "points": [
+     "1:True"
+    ],
+    "or": null
+   },
+   {
+    "n": "13",
+    "type": "written",
+    "marks": 1,
+    "correct": "",
+    "points": [
+     "1:False"
+    ],
+    "or": null
+   },
+   {
+    "n": "14",
+    "type": "written",
+    "marks": 1,
+    "correct": "",
+    "points": [
+     "1:True"
+    ],
+    "or": null
+   },
+   {
+    "n": "15",
+    "type": "written",
+    "marks": 1,
+    "correct": "",
+    "points": [
+     "1:False"
+    ],
+    "or": null
+   },
+   {
+    "n": "16",
+    "type": "written",
+    "marks": 2,
+    "correct": "",
+    "points": [
+     "1:Society is a web of social relationships",
+     "1:among people who live together and interact regularly"
+    ],
+    "or": null
+   },
+   {
+    "n": "17",
+    "type": "written",
+    "marks": 2,
+    "correct": "",
+    "points": [
+     "1:A small group with close, face-to-face and personal relations",
+     "1:Example: family / friends / play group"
+    ],
+    "or": null
+   },
+   {
+    "n": "18",
+    "type": "written",
+    "marks": 2,
+    "correct": "",
+    "points": [
+     "1:Ascribed status is given by birth, e.g. caste, sex",
+     "1:Achieved status is gained by one's own effort, e.g. doctor, teacher"
+    ],
+    "or": null
+   },
+   {
+    "n": "19",
+    "type": "written",
+    "marks": 2,
+    "correct": "",
+    "points": [
+     "2:Any two: family, school, peer group, mass media, religion"
+    ],
+    "or": null
+   },
+   {
+    "n": "20",
+    "type": "written",
+    "marks": 2,
+    "correct": "",
+    "points": [
+     "1:Movement of people from one place to another",
+     "1:to live there for a long time, e.g. from a village to a city for work"
+    ],
+    "or": null
+   },
+   {
+    "n": "21",
+    "type": "written",
+    "marks": 2,
+    "correct": "",
+    "points": [
+     "2:Any two: it is learned; it is shared; it passes from one generation to the next; it changes over time"
+    ],
+    "or": null
+   },
+   {
+    "n": "22",
+    "type": "written",
+    "marks": 3,
+    "correct": "",
+    "points": [
+     "3:Any three: having children; socialisation of children; economic support; emotional support; care of the old"
+    ],
+    "or": null
+   },
+   {
+    "n": "23",
+    "type": "written",
+    "marks": 3,
+    "correct": "",
+    "points": [
+     "3:Any three: technology; education; urbanisation and migration; growth of population; new laws; new ideas"
+    ],
+    "or": null
+   },
+   {
+    "n": "24",
+    "type": "written",
+    "marks": 3,
+    "correct": "",
+    "points": [
+     "3:Any three: membership by birth; marriage within the caste; hereditary occupation; order of high and low; limits on food and social contact"
+    ],
+    "or": null
+   },
+   {
+    "n": "25",
+    "type": "written",
+    "marks": 4,
+    "correct": "",
+    "points": [
+     "1.5:Division of society into higher and lower layers on the basis of wealth, power and prestige",
+     "1.5:It is universal: found in every society",
+     "1:It is social and creates inequality"
+    ],
+    "or": [
+     "2:Growth of towns and cities as people move from villages",
+     "1:Nuclear families increase",
+     "1:The role of women changes; more women go to work"
+    ]
+   }
+  ],
+  "warnings": []
+ },
+ "scan": {
+  "seconds": 804,
+  "rows": [
+   {
+    "n": "1",
+    "type": "mcq",
+    "marks": 1,
+    "correct": "B",
+    "points": [],
+    "or": null
+   },
+   {
+    "n": "2",
+    "type": "mcq",
+    "marks": 1,
+    "correct": "A",
+    "points": [],
+    "or": null
+   },
+   {
+    "n": "3",
+    "type": "mcq",
+    "marks": 1,
+    "correct": "C",
+    "points": [],
+    "or": null
+   },
+   {
+    "n": "4",
+    "type": "mcq",
+    "marks": 1,
+    "correct": "B",
+    "points": [],
+    "or": null
+   },
+   {
+    "n": "5",
+    "type": "mcq",
+    "marks": 1,
+    "correct": "A",
+    "points": [],
+    "or": null
+   },
+   {
+    "n": "6",
+    "type": "mcq",
+    "marks": 1,
+    "correct": "C",
+    "points": [],
+    "or": null
+   },
+   {
+    "n": "7",
+    "type": "mcq",
+    "marks": 1,
+    "correct": "A",
+    "points": [],
+    "or": null
+   },
+   {
+    "n": "8",
+    "type": "mcq",
+    "marks": 1,
+    "correct": "B",
+    "points": [],
+    "or": null
+   },
+   {
+    "n": "9",
+    "type": "written",
+    "marks": 1,
+    "correct": "",
+    "points": [
+     "1:family"
+    ],
+    "or": null
+   },
+   {
+    "n": "10",
+    "type": "written",
+    "marks": 1,
+    "correct": "",
+    "points": [
+     "1:socialisation"
+    ],
+    "or": null
+   },
+   {
+    "n": "11",
+    "type": "written",
+    "marks": 1,
+    "correct": "",
+    "points": [
+     "1:monogamy"
+    ],
+    "or": null
+   },
+   {
+    "n": "12",
+    "type": "written",
+    "marks": 1,
+    "correct": "",
+    "points": [
+     "1:True"
+    ],
+    "or": null
+   },
+   {
+    "n": "13",
+    "type": "written",
+    "marks": 1,
+    "correct": "",
+    "points": [
+     "1:False"
+    ],
+    "or": null
+   },
+   {
+    "n": "14",
+    "type": "written",
+    "marks": 1,
+    "correct": "",
+    "points": [
+     "1:True"
+    ],
+    "or": null
+   },
+   {
+    "n": "15",
+    "type": "written",
+    "marks": 1,
+    "correct": "",
+    "points": [
+     "1:False"
+    ],
+    "or": null
+   },
+   {
+    "n": "16",
+    "type": "written",
+    "marks": 2,
+    "correct": "",
+    "points": [
+     "1:Society is a web of social relationships",
+     "1:among people who live together and interact regularly"
+    ],
+    "or": null
+   },
+   {
+    "n": "17",
+    "type": "written",
+    "marks": 2,
+    "correct": "",
+    "points": [
+     "1:A small group with close, face-to-face and personal relations",
+     "1:Example: family / friends / play group"
+    ],
+    "or": null
+   },
+   {
+    "n": "18",
+    "type": "written",
+    "marks": 2,
+    "correct": "",
+    "points": [
+     "1:Ascribed status is given by birth, e.g. caste, sex",
+     "1:Achieved status is gained by one's own effort, e.g. doctor, teacher"
+    ],
+    "or": null
+   },
+   {
+    "n": "19",
+    "type": "written",
+    "marks": 2,
+    "correct": "",
+    "points": [
+     "2:Any two: family, school, peer group, mass media, religion"
+    ],
+    "or": null
+   },
+   {
+    "n": "20",
+    "type": "written",
+    "marks": 2,
+    "correct": "",
+    "points": [
+     "1:Movement of people from one place to another",
+     "1:to live there for a long time, e.g. from a village to a city for work"
+    ],
+    "or": null
+   },
+   {
+    "n": "21",
+    "type": "written",
+    "marks": 2,
+    "correct": "",
+    "points": [
+     "2:Any two: it is learned; it is shared; it passes from one generation to the next; it changes over time"
+    ],
+    "or": null
+   },
+   {
+    "n": "22",
+    "type": "written",
+    "marks": 3,
+    "correct": "",
+    "points": [
+     "3:Any three: having children; socialisation of children; economic support; emotional support; care of the old"
+    ],
+    "or": null
+   },
+   {
+    "n": "23",
+    "type": "written",
+    "marks": 3,
+    "correct": "",
+    "points": [
+     "3:Any three: technology; education; urbanisation and migration; growth of population; new laws; new ideas"
+    ],
+    "or": null
+   },
+   {
+    "n": "24",
+    "type": "written",
+    "marks": 3,
+    "correct": "",
+    "points": [
+     "3:Any three: membership by birth; marriage within the caste; hereditary occupation; order of high and low; limits on food and social contact"
+    ],
+    "or": null
+   },
+   {
+    "n": "25",
+    "type": "written",
+    "marks": 4,
+    "correct": "",
+    "points": [
+     "2:Division of society into higher and lower layers on the basis of wealth, power and prestige",
+     "1:It is universal: found in every society",
+     "1:It is social and creates inequality"
+    ],
+    "or": [
+     "2:Growth of towns and cities as people move from villages",
+     "1:Nuclear families increase",
+     "1:The role of women changes; more women go to work"
+    ]
+   }
+  ],
+  "warnings": [
+   "Question paper: every page was read with OCR. Check numbers, marks and spellings against the original.",
+   "Answer key: every page was read with OCR. Check numbers, marks and spellings against the original."
+  ]
+ }
+}
