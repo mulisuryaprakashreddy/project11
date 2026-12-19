@@ -1,0 +1,43 @@
+# Dependencies and package-manager caches
+node_modules/
+.pnpm-store/
+
+# Compiled output and test reports
+/dist/
+/build/
+/coverage/
+*.tsbuildinfo
+
+# Local configuration and secrets; keep the setup template
+.env
+.env.*
+!.env.example
+
+# Runtime logs, uploads, and local telemetry databases
+*.log
+/logs/
+/uploads/
+/ai/*.db
+/ai/*.db-*
+/ai/*.sqlite
+/ai/*.sqlite-*
+
+# Downloaded model weights and Python runtime caches
+/model-storage/
+/ai/model-storage/
+/ai/datasets/
+/ai/training-runs/
+.cache/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local editor and operating-system files
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo

@@ -1,0 +1,6 @@
+# the layout model (PP-DocLayoutV3) that finds drawings and tables runs on torch + transformers
+-r requirements.txt
+torch==2.15.0
+torchvision==0.29.2
+transformers==5.22.1
+huggingface_hub==2.4.0

@@ -1,0 +1,235 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url = env("DATABASE_URL")
+}
+
+enum UserRole {
+  ADMIN
+  TEACHER
+}
+
+model User {
+  id String @id @default(cuid())
+  email String @unique
+  passwordHash String
+  role UserRole
+  teacher Teacher?
+  admin Admin?
+  auditLogs AuditLog[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Admin {
+  id String @id @default(cuid())
+  userId String @unique
+  name String
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Teacher {
+  id String @id @default(cuid())
+  userId String @unique
+  name String
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  subjects TeacherSubject[]
+  exams Exam[]
+}
+
+model Student {
+  id String @id @default(cuid())
+  studentId String @unique
+  name String
+  rollNumber String?
+  classId String?
+  section String?
+  academicYear String?
+  class SchoolClass? @relation(fields: [classId], references: [id])
+  answerSheets AnswerSheet[]
+}
+
+model SchoolClass {
+  id String @id @default(cuid())
+  name String
+  students Student[]
+}
+
+model Subject {
+  academicUnits AcademicSubject[]
+  id String @id @default(cuid())
+  name String
+  code String? @unique
+  teachers TeacherSubject[]
+  exams Exam[]
+}
+
+model TeacherSubject {
+  teacherId String
+  subjectId String
+  teacher Teacher @relation(fields: [teacherId], references: [id], onDelete: Cascade)
+  subject Subject @relation(fields: [subjectId], references: [id], onDelete: Cascade)
+  @@id([teacherId, subjectId])
+}
+
+model Exam {
+  id String @id @default(cuid())
+  title String
+  teacherId String
+  subjectId String
+  // DRAFT (no papers) -> PROCESSING -> PAPERS_REVIEW -> READY (paper confirmed)
+  status String @default("DRAFT")
+  examName String?
+  totalMarks Float?
+  // names from the campus down to the sections, for display
+  path Json?
+  sectionIds Json?
+  // the question paper and answer key in the fixed structure (docs/STRUCTURE.md)
+  paper Json?
+  // question id -> true once the teacher has checked it
+  checked Json?
+  published Boolean @default(false)
+  // folder under uploads/exams holding the original files and page images
+  filesKey String?
+  // only while status is PROCESSING: the status to go back to if the job does not finish,
+  // and the upload folder of the papers being read (it becomes filesKey when the job succeeds)
+  prevStatus String?
+  pendingFilesKey String?
+  jobProgress Int @default(0)
+  jobStage String?
+  jobError String?
+  teacher Teacher @relation(fields: [teacherId], references: [id])
+  subject Subject @relation(fields: [subjectId], references: [id])
+  questionPaper QuestionPaper?
+  questions Question[]
+  answerSheets AnswerSheet[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model QuestionPaper {
+  id String @id @default(cuid())
+  examId String @unique
+  fileUrl String
+  status String @default("UPLOADED")
+  exam Exam @relation(fields: [examId], references: [id], onDelete: Cascade)
+}
+
+model Question {
+  id String @id @default(cuid())
+  examId String
+  questionNumber String
+  questionText String
+  maximumMarks Float
+  section String?
+  extractionStatus String @default("PENDING")
+  exam Exam @relation(fields: [examId], references: [id], onDelete: Cascade)
+  answerKey AnswerKey?
+  studentAnswers StudentAnswer[]
+  @@unique([examId, questionNumber])
+}
+
+model AnswerKey {
+  id String @id @default(cuid())
+  questionId String @unique
+  answerText String
+  version Int @default(1)
+  question Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+}
+
+model AnswerSheet {
+  id String @id @default(cuid())
+  examId String
+  studentId String
+  // folder under uploads/sheets holding the scan and its page images
+  fileUrl String
+  // READING -> CHECK -> EVALUATED -> APPROVED, or FAILED
+  status String @default("UPLOADED")
+  // the student's answers in the fixed structure, with the teacher's ticks and marks
+  sheet Json?
+  pages Int @default(0)
+  progress Int @default(0)
+  stage String?
+  error String?
+  exam Exam @relation(fields: [examId], references: [id], onDelete: Cascade)
+  student Student @relation(fields: [studentId], references: [id])
+  studentAnswers StudentAnswer[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @default(now()) @updatedAt
+  @@index([examId])
+}
+
+model StudentAnswer {
+  id String @id @default(cuid())
+  answerSheetId String
+  questionId String
+  rawOcrText String?
+  correctedText String?
+  suggestedMarks Float?
+  teacherFinalMarks Float?
+  confidenceScore Float?
+  status String @default("PENDING")
+  answerSheet AnswerSheet @relation(fields: [answerSheetId], references: [id], onDelete: Cascade)
+  question Question @relation(fields: [questionId], references: [id])
+  @@unique([answerSheetId, questionId])
+}
+
+model AuditLog {
+  id String @id @default(cuid())
+  userId String
+  action String
+  entity String
+  entityId String
+  metadata Json?
+  createdAt DateTime @default(now())
+  user User @relation(fields: [userId], references: [id])
+}
+
+
+// University -> Campus or College -> Department -> Programme -> Class -> Section
+enum AcademicKind {
+  UNIVERSITY
+  CAMPUS
+  COLLEGE
+  DEPARTMENT
+  PROGRAMME
+  CLASS
+  SECTION
+}
+
+model AcademicYear {
+  id String @id @default(cuid())
+  name String @unique
+  startsOn DateTime @db.Date
+  endsOn DateTime @db.Date
+  active Boolean @default(true)
+  units AcademicUnit[]
+}
+
+model AcademicUnit {
+  id String @id @default(cuid())
+  kind AcademicKind
+  code String @unique
+  name String
+  active Boolean @default(true)
+  parentId String?
+  parent AcademicUnit? @relation("AcademicHierarchy", fields: [parentId], references: [id], onDelete: Restrict)
+  children AcademicUnit[] @relation("AcademicHierarchy")
+  academicYearId String?
+  academicYear AcademicYear? @relation(fields: [academicYearId], references: [id], onDelete: Restrict)
+  semesterNumber Int?
+  subjects AcademicSubject[]
+  createdAt DateTime @default(now())
+  @@index([parentId, kind])
+}
+
+model AcademicSubject {
+  academicUnitId String
+  subjectId String
+  academicUnit AcademicUnit @relation(fields: [academicUnitId], references: [id], onDelete: Restrict)
+  subject Subject @relation(fields: [subjectId], references: [id], onDelete: Restrict)
+  @@id([academicUnitId, subjectId])
+}

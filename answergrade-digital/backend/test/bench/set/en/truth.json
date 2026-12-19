@@ -1,0 +1,336 @@
+{
+ "language": "en",
+ "questions": [
+  {
+   "number": "1",
+   "kind": "mcq",
+   "marks": 1,
+   "text": "The unit of electric current is the _____.",
+   "key": 1,
+   "options": [
+    "volt",
+    "ampere",
+    "ohm",
+    "watt"
+   ],
+   "statements": null
+  },
+  {
+   "number": "2",
+   "kind": "mcq",
+   "marks": 1,
+   "text": "Which gas do green plants take in during photosynthesis?",
+   "key": 2,
+   "options": [
+    "oxygen",
+    "nitrogen",
+    "carbon dioxide",
+    "hydrogen"
+   ],
+   "statements": null
+  },
+  {
+   "number": "3",
+   "kind": "mcq",
+   "marks": 1,
+   "text": "The centre of an atom is called the _____.",
+   "key": 0,
+   "options": [
+    "nucleus",
+    "electron",
+    "shell",
+    "orbit"
+   ],
+   "statements": null
+  },
+  {
+   "number": "4",
+   "kind": "mcq",
+   "marks": 1,
+   "text": "Water boils at _____ degrees Celsius at sea level.",
+   "key": 2,
+   "options": [
+    "50",
+    "90",
+    "100",
+    "120"
+   ],
+   "statements": null
+  },
+  {
+   "number": "5",
+   "kind": "written",
+   "marks": 2,
+   "text": "State Ohm's law.",
+   "key": [
+    "The current through a conductor is directly proportional to the voltage across it.",
+    "The temperature must stay constant."
+   ],
+   "options": null,
+   "statements": null
+  },
+  {
+   "number": "6",
+   "kind": "written",
+   "marks": 2,
+   "text": "What is evaporation?",
+   "key": [
+    "Evaporation is the change of a liquid into vapour from its surface.",
+    "It happens below the boiling point."
+   ],
+   "options": null,
+   "statements": null
+  },
+  {
+   "number": "7",
+   "kind": "written",
+   "marks": 3,
+   "text": "Write three uses of roots for a plant.",
+   "key": [
+    "Roots hold the plant firmly in the soil.",
+    "Roots absorb water from the soil.",
+    "Roots absorb dissolved minerals."
+   ],
+   "options": null,
+   "statements": null
+  },
+  {
+   "number": "8",
+   "kind": "tf",
+   "marks": 2,
+   "text": "State True or False :",
+   "key": [
+    false,
+    true
+   ],
+   "options": null,
+   "statements": [
+    "Sound travels faster in air than in steel.",
+    "The Sun is a star."
+   ]
+  },
+  {
+   "number": "9",
+   "kind": "diagram",
+   "marks": 3,
+   "text": "Draw a neat labelled diagram of a simple electric circuit.",
+   "key": [
+    "Battery shown.",
+    "Bulb shown.",
+    "Wires joined in a closed loop."
+   ],
+   "options": null,
+   "statements": null
+  },
+  {
+   "number": "10",
+   "kind": "written",
+   "marks": 4,
+   "text": "Explain the water cycle in four steps.",
+   "key": [
+    "Water evaporates from seas and rivers.",
+    "The vapour rises and cools to form clouds.",
+    "Water falls back as rain.",
+    "Rain water flows back to the sea."
+   ],
+   "options": null,
+   "statements": null
+  }
+ ],
+ "students": [
+  {
+   "answers": {
+    "1": [
+     "(B) ampere"
+    ],
+    "2": [
+     "(C) carbon dioxide"
+    ],
+    "3": [
+     "(A) nucleus"
+    ],
+    "4": [
+     "(C) 100"
+    ],
+    "5": [
+     "The current through a conductor is directly",
+     "proportional to the voltage across it.",
+     "The temperature must stay constant."
+    ],
+    "6": [
+     "Evaporation is the change of a liquid into",
+     "vapour from its surface.",
+     "It happens below the boiling point."
+    ],
+    "7": [
+     "Roots hold the plant firmly in the soil.",
+     "Roots absorb water from the soil.",
+     "Roots absorb dissolved minerals."
+    ],
+    "8": [
+     "(a) False",
+     "(b) True"
+    ],
+    "9": [],
+    "10": [
+     "Water evaporates from seas and rivers.",
+     "The vapour rises and cools to form clouds.",
+     "Water falls back as rain.",
+     "Rain water flows back to the sea."
+    ]
+   },
+   "chosen": {
+    "1": 1,
+    "2": 2,
+    "3": 0,
+    "4": 2
+   },
+   "tf": {
+    "8": [
+     false,
+     true
+    ]
+   },
+   "drawings": [
+    {
+     "question": "9",
+     "page": 1
+    }
+   ],
+   "crossed": [],
+   "unlabelled": [],
+   "file": "student-1.pdf",
+   "pages": 2,
+   "font": "Caveat"
+  },
+  {
+   "answers": {
+    "1": [
+     "(D) watt"
+    ],
+    "2": [
+     "(D) hydrogen"
+    ],
+    "3": [
+     "(A) nucleus"
+    ],
+    "4": [
+     "(C) 100"
+    ],
+    "5": [
+     "The current through a conductor is directly",
+     "proportional to the voltage across it.",
+     "The temperature must stay constant."
+    ],
+    "6": [
+     "Evaporation is the change of a liquid into",
+     "vapour from its surface.",
+     "It happens below the boiling point."
+    ],
+    "7": [
+     "Roots hold the plant firmly in the soil.",
+     "Roots absorb water from the soil."
+    ],
+    "8": [
+     "(a) False",
+     "(b) True"
+    ],
+    "9": [],
+    "10": [
+     "Water evaporates from seas and rivers.",
+     "The vapour rises and cools to form clouds.",
+     "Water falls back as rain.",
+     "Rain water flows back to the sea."
+    ]
+   },
+   "chosen": {
+    "1": 3,
+    "2": 3,
+    "3": 0,
+    "4": 2
+   },
+   "tf": {
+    "8": [
+     false,
+     true
+    ]
+   },
+   "drawings": [
+    {
+     "question": "9",
+     "page": 1
+    }
+   ],
+   "crossed": [],
+   "unlabelled": [
+    "7"
+   ],
+   "file": "student-2.pdf",
+   "pages": 2,
+   "font": "IndieFlower"
+  },
+  {
+   "answers": {
+    "1": [
+     "(B) ampere"
+    ],
+    "2": [
+     "(A) oxygen"
+    ],
+    "3": [
+     "(A) nucleus"
+    ],
+    "4": [
+     "(A) 50"
+    ],
+    "5": [
+     "The current through a conductor is directly",
+     "proportional to the voltage across it."
+    ],
+    "6": [
+     "Evaporation is the change of a liquid into",
+     "vapour from its surface."
+    ],
+    "7": [
+     "Roots hold the plant firmly in the soil.",
+     "Roots absorb water from the soil.",
+     "Roots absorb dissolved minerals."
+    ],
+    "8": [
+     "(a) False",
+     "(b) True"
+    ],
+    "9": [],
+    "10": [
+     "Water evaporates from seas and rivers.",
+     "Water falls back as rain."
+    ]
+   },
+   "chosen": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 0
+   },
+   "tf": {
+    "8": [
+     false,
+     true
+    ]
+   },
+   "drawings": [
+    {
+     "question": "9",
+     "page": 1
+    }
+   ],
+   "crossed": [
+    "6"
+   ],
+   "unlabelled": [],
+   "file": "student-3.pdf",
+   "pages": 1,
+   "font": "PatrickHand"
+  }
+ ]
+}

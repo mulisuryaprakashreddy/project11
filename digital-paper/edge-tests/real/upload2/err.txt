@@ -1,0 +1,167 @@
+PROGRESS {"percent": 2, "stage": "Cleaning page 1 of 3"}
+PROGRESS {"percent": 11, "stage": "Cleaning page 2 of 3"}
+PROGRESS {"percent": 21, "stage": "Cleaning page 3 of 3"}
+PROGRESS {"percent": 32, "stage": "Reading the question numbers"}
+[transformers] `PaddleOCRVLProcessor` defines `image_processor_class = 'AutoImageProcessor'`, which is deprecated. Register the correct mapping in `AutoImageProcessor` instead.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section'}
+Loading weights:   0%|          | 0/608 [00:00<?, ?it/s]Loading weights:   3%|▎         | 20/608 [00:00<00:03, 188.88it/s]Loading weights:   6%|▋         | 39/608 [00:00<00:04, 132.21it/s]Loading weights:   9%|▉         | 54/608 [00:00<00:04, 126.99it/s]Loading weights:  11%|█         | 68/608 [00:00<00:04, 128.34it/s]Loading weights:  13%|█▎        | 82/608 [00:00<00:04, 126.30it/s]Loading weights:  16%|█▌        | 95/608 [00:00<00:04, 119.35it/s]Loading weights:  18%|█▊        | 108/608 [00:00<00:04, 108.67it/s]Loading weights:  20%|█▉        | 120/608 [00:01<00:04, 98.97it/s] Loading weights:  22%|██▏       | 131/608 [00:01<00:05, 89.25it/s]Loading weights:  23%|██▎       | 142/608 [00:01<00:05, 85.20it/s]Loading weights:  25%|██▍       | 151/608 [00:01<00:05, 80.07it/s]Loading weights:  29%|██▉       | 177/608 [00:01<00:03, 119.99it/s]Loading weights:  33%|███▎      | 200/608 [00:01<00:02, 143.77it/s]Loading weights:  39%|███▉      | 238/608 [00:01<00:01, 201.52it/s]Loading weights:  43%|████▎     | 264/608 [00:01<00:01, 213.20it/s]Loading weights:  50%|████▉     | 303/608 [00:02<00:01, 252.48it/s]Loading weights:  54%|█████▍    | 330/608 [00:02<00:01, 235.57it/s]Loading weights:  59%|█████▉    | 358/608 [00:02<00:01, 246.78it/s]Loading weights:  63%|██████▎   | 384/608 [00:02<00:00, 248.44it/s]Loading weights:  67%|██████▋   | 410/608 [00:02<00:00, 236.43it/s]Loading weights:  72%|███████▏  | 436/608 [00:02<00:00, 240.65it/s]Loading weights:  76%|███████▌  | 462/608 [00:02<00:00, 237.29it/s]Loading weights:  80%|███████▉  | 486/608 [00:02<00:00, 237.21it/s]Loading weights:  84%|████████▍ | 512/608 [00:02<00:00, 242.30it/s]Loading weights:  89%|████████▉ | 540/608 [00:03<00:00, 225.54it/s]Loading weights:  94%|█████████▍| 574/608 [00:03<00:00, 209.14it/s]Loading weights:  98%|█████████▊| 596/608 [00:03<00:00, 202.73it/s]Loading weights: 100%|██████████| 608/608 [00:03<00:00, 179.69it/s]
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 33, "stage": "Reading the question numbers (1 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 33, "stage": "Reading the question numbers (2 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 34, "stage": "Reading the question numbers (3 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 35, "stage": "Reading the question numbers (4 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 36, "stage": "Reading the question numbers (5 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 36, "stage": "Reading the question numbers (6 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 37, "stage": "Reading the question numbers (7 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 38, "stage": "Reading the question numbers (8 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 38, "stage": "Reading the question numbers (9 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 39, "stage": "Reading the question numbers (10 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 40, "stage": "Reading the question numbers (11 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 41, "stage": "Reading the question numbers (12 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 41, "stage": "Reading the question numbers (13 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 42, "stage": "Reading the question numbers (14 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 43, "stage": "Reading the question numbers (15 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 43, "stage": "Reading the question numbers (16 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 44, "stage": "Reading the question numbers (17 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 45, "stage": "Reading the question numbers (18 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 46, "stage": "Reading the question numbers (19 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 46, "stage": "Reading the question numbers (20 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 47, "stage": "Reading the question numbers (21 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 48, "stage": "Reading the question numbers (22 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 48, "stage": "Reading the question numbers (23 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 49, "stage": "Reading the question numbers (24 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 50, "stage": "Reading the question numbers (25 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 51, "stage": "Reading the question numbers (26 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 51, "stage": "Reading the question numbers (27 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 52, "stage": "Reading the question numbers (28 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 53, "stage": "Reading the question numbers (29 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 53, "stage": "Reading the question numbers (30 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 54, "stage": "Reading the question numbers (31 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 55, "stage": "Reading the question numbers (32 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 56, "stage": "Reading the question numbers (33 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 56, "stage": "Reading the question numbers (34 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 57, "stage": "Reading the question numbers (35 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 58, "stage": "Reading the question numbers (36 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 58, "stage": "Reading the question numbers (37 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 59, "stage": "Reading the question numbers (38 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 60, "stage": "Reading the question numbers (39 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 60, "stage": "Reading the question numbers (40 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 61, "stage": "Reading the question numbers (41 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 62, "stage": "Reading the question numbers (42 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 63, "stage": "Reading the question numbers (43 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 63, "stage": "Reading the question numbers (44 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 64, "stage": "Reading the question numbers (45 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 65, "stage": "Reading the question numbers (46 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 65, "stage": "Reading the question numbers (47 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 66, "stage": "Reading the question numbers (48 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 67, "stage": "Reading the question numbers (49 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 68, "stage": "Reading the question numbers (50 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 68, "stage": "Reading the question numbers (51 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 69, "stage": "Reading the question numbers (52 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 70, "stage": "Reading the question numbers (53 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 70, "stage": "Reading the question numbers (54 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 71, "stage": "Reading the question numbers (55 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 72, "stage": "Reading the question numbers (56 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 73, "stage": "Reading the question numbers (57 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 73, "stage": "Reading the question numbers (58 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 74, "stage": "Reading the question numbers (59 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 75, "stage": "Reading the question numbers (60 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 75, "stage": "Reading the question numbers (61 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 76, "stage": "Reading the question numbers (62 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 77, "stage": "Reading the question numbers (63 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 78, "stage": "Reading the question numbers (64 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 78, "stage": "Reading the question numbers (65 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 79, "stage": "Reading the question numbers (66 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 80, "stage": "Reading the question numbers (67 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 80, "stage": "Reading the question numbers (68 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 81, "stage": "Reading the question numbers (69 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 82, "stage": "Reading the question numbers (70 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 83, "stage": "Reading the question numbers (71 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 83, "stage": "Reading the question numbers (72 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 84, "stage": "Reading the question numbers (73 of 73)"}
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+PROGRESS {"percent": 86, "stage": "Cutting out the answers"}

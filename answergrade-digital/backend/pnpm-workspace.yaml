@@ -1,0 +1,15 @@
+# Packages that may run their install scripts. pnpm blocks these scripts unless they are listed here.
+allowBuilds:
+  # NestLens stores its request log in SQLite; without its native build it falls back to memory
+  better-sqlite3: true
+  '@prisma/client': true
+  '@prisma/engines': true
+  prisma: true
+  bcrypt: true
+  esbuild: true
+  # only sends install statistics
+  '@scarf/scarf': false
+overrides:
+  confbox: 0.2.4
+  # 11.x has no ready-made build for this Node version and would need a C++ compiler
+  better-sqlite3: 13.0.3

@@ -1,0 +1,8 @@
+{
+  "watch": ["src", "scripts/dev-runner.mjs", ".env", "tsconfig.json", "tsconfig.build.json"],
+  "ext": "ts,mjs,json,env",
+  "ignore": ["dist/**", "node_modules/**", "ai/**"],
+  "delay": "500",
+  "exec": "node scripts/dev-runner.mjs",
+  "signal": "SIGTERM"
+}
