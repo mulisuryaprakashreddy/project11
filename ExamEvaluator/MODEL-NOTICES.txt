@@ -1,0 +1,42 @@
+Bundled pretrained model files
+==============================
+
+The five models below are derived from official PaddlePaddle releases.
+Each model card specifies Apache-2.0. See LICENSE-APACHE-2.0.txt for the license.
+
+Orientation
+https://huggingface.co/PaddlePaddle/PP-LCNet_x1_0_doc_ori
+
+Document layout
+https://huggingface.co/PaddlePaddle/PP-DocLayout-S
+
+Text detection
+https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_det
+
+Short English and numeric label recognition
+https://huggingface.co/PaddlePaddle/en_PP-OCRv5_mobile_rec
+
+Second recognition pass
+https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_rec
+
+Modification notice for every bundled model.onnx and labels.json
+The original models were converted to ONNX format using Paddle2ONNX 2.1.0
+with opset 17 and PaddlePaddle 3.2.2. No weights were retrained. The layout
+classes and OCR character sets were extracted from the corresponding model
+metadata. OCR vocabularies include a blank token and final space for CTC.
+The application implements preprocessing and decoding locally. models.json
+lists SHA-256 checksums for these converted files. The model check uses no
+network. If a file is damaged, extract a fresh copy of the release.
+The web application reads local files only. No Nemotron model is bundled.
+Third-party Python packages install separately under their own licenses.
+
+The two-column exercise uses rasterized sample text in Kalam from Google Fonts
+(https://fonts.google.com/specimen/Kalam). The font file is not redistributed.
+
+Optional vision model for teacher suggestions (separate download)
+https://ollama.com/library/qwen3-vl:2b-instruct
+https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct
+The Qwen model card specifies Apache-2.0. Its weights and the Ollama
+runtime are installed separately. Ollama provides the quantized version.
+See https://docs.ollama.com/capabilities/vision and
+https://docs.ollama.com/capabilities/structured-outputs for the local API.

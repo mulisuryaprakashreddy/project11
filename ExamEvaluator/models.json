@@ -1,0 +1,20 @@
+{
+  "PP-LCNet_x1_0_doc_ori": {
+    "model.onnx": "6b742aebce6f0f7f71f747931ac7becfc7c96c51641e14943b291eeb334e7947"
+  },
+  "PP-OCRv5_mobile_det": {
+    "model.onnx": "c8d9b07063420ce5365c74e42532de48238feeeedcdb7a330b195708bc38a93f"
+  },
+  "PP-OCRv5_mobile_rec": {
+    "labels.json": "b6a811efc57fd609fd420abb7ca2b45d428b53cc4e408502fa12823da67df66d",
+    "model.onnx": "bcb195e3463eb9e46ef419b8a01ea4729577de5fd63c64f0a762e43bd64256e7"
+  },
+  "en_PP-OCRv5_mobile_rec": {
+    "labels.json": "30068d4c87b2f94e4f3e8a4f962e41da42d5f29a750dd59a2a8fcac31ed8e70d",
+    "model.onnx": "70b2450eed39599af6b996c27a2f1a0ef30eeb49f9f66dd3e74f28f652befc89"
+  },
+  "PP-DocLayout-S": {
+    "labels.json": "2629755435d74e7b9292ea7d9382698c9da9d9e7cd3d02daa05892056b12c3a6",
+    "model.onnx": "33688dbee1c23e34b81777e97cb428eb40f24b242c02b5f623484959e830aec8"
+  }
+}

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Paperbench | Teacher workspace</title>
+<link rel="stylesheet" href="/static/style.css">
+<script defer src="/static/app.js"></script>
+<link rel="stylesheet" href="/static/dark.css"><script defer src="/static/workspace.js"></script></head>
+<body>
+<section id="login" hidden>
+<div class="intro">
+<div class="logo"><i></i>Paperbench</div>
+<div class="hero"><svg class="art" viewBox="0 0 440 265" fill="none" aria-hidden="true">
+<defs><linearGradient id="sheet" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#397dff"/><stop offset="1" stop-color="#12359b"/></linearGradient></defs>
+<g stroke="#497dff" stroke-width="1.5" stroke-linejoin="round">
+<path d="M47 165l184-90 161 78-185 92z" fill="#0b1c4c"/>
+<path d="M47 143l184-90 161 78-185 92z" fill="#102b71"/>
+<path d="M47 121l184-90 161 78-185 92z" fill="url(#sheet)" stroke="#8bb9ff"/>
+</g><g transform="matrix(.88 .43 -.88 .43 230 49)" fill="#e2efff">
+<rect width="66" height="9" rx="4"/><rect y="27" width="138" height="5" rx="2"/>
+<rect y="44" width="120" height="5" rx="2"/><rect y="61" width="130" height="5" rx="2"/>
+<rect y="97" width="18" height="18" rx="2"/><rect y="104" x="30" width="89" height="5"/>
+<rect y="132" width="18" height="18" rx="2"/><rect y="139" x="30" width="116" height="5"/>
+</g><circle cx="330" cy="80" r="39" fill="#0b1e4d" stroke="#80baff" stroke-width="2"/>
+<path d="M313 79l12 12 22-24" stroke="#9ad1ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<h1>Every answer,<br><span>side by side.</span></h1>
+<p>Compare handwritten answers with the key, review suggested marks and export your results.</p></div>
+<small>Local workspace &nbsp; / &nbsp; Teacher edition</small></div>
+<div class="signin"><form id="loginForm"><div class="eyebrow">Teacher access</div><h1>Sign in</h1>
+<p>Enter your credentials to open Paperbench.</p>
+<label>Username<input id="username" autocomplete="username" placeholder="Teacher username" required></label>
+<label>Password<div class="secret"><input id="password" type="password" required autocomplete="current-password" placeholder="Enter password"><button id="show" type="button">Show</button></div></label>
+<p id="loginError" role="alert"></p><button class="primary">Sign in &nbsp; &rarr;</button>
+<small>PDFs and marks stay on this computer.</small></form></div>
+</section>
+<header hidden id="nav"><button id="brand" class="logo"><i></i>Paperbench</button><div class="grow"></div><span id="saved"></span><button id="back" hidden>All papers</button><button id="logout">Sign out</button></header>
+<main id="setup" hidden><div class="eyebrow">01 &nbsp; / &nbsp; Class details</div>
+<h1>Which class are you marking?</h1><p>These details will appear in your marks CSV.</p>
+<form id="classForm" class="panel">
+<label>School or college name<input id="institution" maxlength="120" placeholder="Institution name" required></label>
+<div class="fields"><label>Class<input id="className" placeholder="e.g. 10" maxlength="40" required></label>
+<label>Section<input id="section" maxlength="40" placeholder="e.g. A" required></label></div>
+<div class="bar"><small>Next &nbsp; / &nbsp; Upload papers</small><button class="primary">Continue &nbsp; &rarr;</button></div></form></main>
+<main id="home" hidden><div class="eyebrow">02 &nbsp; / &nbsp; Exam files</div>
+<div class="bar"><div><h1>Upload papers</h1><p id="classDisplay"></p></div><button id="editClass">Edit class</button></div>
+<form id="upload" class="panel">
+<div class="fields"><label>Exam name<input name="name" required placeholder="Science · Paper 01" maxlength="90"></label><label>Exam source<select name="reuse" id="reuse"><option value="">New question paper and key</option></select></label></div>
+<div class="fields extras"><label>Student name or ID<input name="student" maxlength="100" placeholder="Defaults to PDF filename"></label>
+<label>Subject<select name="subject"><option value="general">General</option><option value="math">Mathematics</option><option value="science">Science</option><option value="language">Language and writing</option><option value="choice">Multiple choice</option></select></label></div>
+<div class="files">
+<label>01 &nbsp; Question paper<input type="file" name="q" accept=".pdf" required></label>
+<label>02 &nbsp; Official answer key<input type="file" name="k" accept=".pdf" required></label>
+<label>03 &nbsp; Student work <span id="optional" hidden></span><input type="file" name="s" multiple required accept=".pdf"></label>
+</div>
+<div class="fields countField">
+<label>Total questions (optional)<input id="questionCount" type="number" name="question_count" min="1" max="999" step="1" placeholder="e.g. 25" inputmode="numeric" aria-describedby="countHelp"></label>
+<p class="muted" id="countHelp">For papers numbered 1 to N, enter the total on the question paper, including skipped questions. Count 3(a) and 3(b) once. Choose one PDF per student. For multiple files, filenames identify students. Leave blank if numbering restarts or has gaps.</p>
+</div>
+<details><summary>Capture settings</summary>
+<div class="fields"><label>Reading mode<select name="mode"><option value="balanced">Balanced · two label readers</option><option value="detail">Detailed · extra image passes</option><option value="manual">PDF text and manual crops</option></select></label>
+<label>Question columns<select name="qcols"></select></label>
+<label>Key columns<select name="kcols"></select></label>
+<label>Student columns<select name="scols"></select></label></div>
+<div class="checks"><label><input type="checkbox" name="straighten" checked> Align photos</label><label><input type="checkbox" name="force_ocr"> Force OCR on question and key</label><label><input type="checkbox" name="native_student"> Use student PDF text if available</label></div>
+</details>
+<div class="bar"><small>Up to 60 MiB and 100 pages per file. Stored on this computer.</small><button class="primary" id="submit">Start evaluation →</button></div>
+</form>
+<div id="progress" class="panel" hidden></div>
+<h2>Saved evaluations</h2><div id="history"></div>
+</main>
+<main id="work" hidden>
+<div class="bar"><div><div class="eyebrow" id="mode"></div><h1 id="name"></h1></div><div class="group"><button id="pages">Inspect pages</button><button id="new">+ Row</button><button id="images">Download crops</button><button id="export" class="primary">Download CSV</button></div></div>
+<label id="batchLabel" hidden>Student paper<select id="batchSelect"></select></label>
+<div class="bar toolbar"><div class="group"><button class="selected" id="all">All rows</button><button id="review">Needs review</button><button id="loose"></button></div><strong id="total"></strong></div>
+<p id="countSummary" class="muted" hidden></p>
+<div class="bar queue"><div id="queueText" role="status"></div><div class="group"><button id="pause">Pause queue</button><button id="retry" hidden>Retry failed</button></div></div><div id="warnings"></div><div id="pool"></div>
+<div class="scroll"><table><thead><tr><th>Question</th><th>Question paper</th><th>Official key</th><th id="studentHead">Student work</th><th id="markHead">Marks</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="guide" class="muted" hidden>After checking the crops, go to All papers and choose Reuse exam to add student work.</p><p id="scoreHelp" class="muted">Check the original pages before finishing. Select an AI badge to inspect its reasoning and Use mark to accept it. Unmatched work is never scored automatically. The subtotal includes all rows with marks. Handle optional questions manually.</p>
+</main>
+<dialog id="advice" aria-labelledby="adviceTitle">
+<div class="bar"><h2 id="adviceTitle">Local marking suggestion</h2><button id="adviceClose">Close ×</button></div>
+<div id="comparison"></div>
+<p id="concerns" class="notice" hidden></p>
+<div class="adviceFields"><label>Marking approach<select id="subject"><option value="general">General</option><option value="choice">Multiple choice / true or false</option><option value="math">Mathematics</option><option value="science">Science</option><option value="language">Language and writing</option></select></label>
+<label>Marking criteria (optional)<textarea id="criteria" rows="2" maxlength="600" placeholder="For example, allow one mark for the method."></textarea></label></div>
+<label>Teacher-verified transcription (optional)<textarea id="verified" rows="2" maxlength="1200" placeholder="Leave blank for AI reading, or type exactly what the student wrote to skip that step."></textarea></label>
+<div class="bar"><button class="primary" id="ask">Get local suggestion</button><small>Qwen3-VL 4B · Local CPU</small></div>
+<div id="opinion" role="status"></div>
+<p class="muted">Check all three crops and the AI reading. Only the teacher awards marks. The CSV lists suggestions separately from awarded marks.</p>
+</dialog>
+<dialog id="edit">
+<div class="bar"><h2>Inspect &amp; crop</h2><button id="close">Close ×</button></div>
+<div class="editor">
+<div class="viewport"><div id="paper"><img id="source" alt="Source page"><canvas id="overlay"></canvas></div></div>
+<aside>
+<div class="fields"><label>Source<select id="role"><option value="q">Question</option><option value="k">Key</option><option value="s">Student</option></select></label><label>Page<select id="page"></select></label></div>
+<div class="group"><button id="prev">←</button><button id="next">→</button><button id="minus">−</button><button id="plus">+</button><button id="fit">Fit</button></div>
+<label>Assign to<select id="assign"></select></label>
+<p id="hint"></p>
+<div id="evidence"></div>
+<div class="group"><button id="full">Whole page</button><button id="original">Original</button></div>
+<div class="group"><button id="apply" class="primary">Save crop</button><button id="copy">Save copy</button></div>
+<div class="group"><button id="delete">Remove crop</button><button id="undo">Reset box</button></div>
+<label class="inline"><input id="showall" type="checkbox" checked> Show other crops</label>
+<div id="fragments"></div>
+</aside></div>
+</dialog>
+<dialog id="metadata"><h2>Question details</h2><form id="rowform">
+<label>Question label<input id="label" required maxlength="64" placeholder="A/2/a"></label>
+<label>Maximum marks<input id="cap" type="number" min="0" step=".01" max="100000"></label>
+<label>Teacher note<textarea id="comment" rows="3" maxlength="3000"></textarea></label>
+<div class="bar"><button type="button" id="drop">Remove row</button><button type="button" id="cancel">Cancel</button><button class="primary">Save</button></div></form></dialog>
+<div id="message" hidden role="alert"></div>
+</body></html>
+
+
+
