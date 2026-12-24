@@ -1,0 +1,181 @@
+{
+  "tags": [
+    "16",
+    "12",
+    "11",
+    "15",
+    "14",
+    "13"
+  ],
+  "passed": [
+    "16",
+    "12",
+    "11",
+    "15",
+    "14",
+    "13"
+  ],
+  "scores": {
+    "16": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "12": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "11": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "15": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "14": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "13": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "a6d4c95e34bf",
+      "role": "s",
+      "page": 1,
+      "tag": "16",
+      "label": "16",
+      "maximum": null,
+      "read": "Q.16 \u00b7 Q.14",
+      "row": "16",
+      "rect": [
+        0.0621915,
+        0.0451977,
+        0.4950642,
+        0.1613701
+      ],
+      "review": [
+        "Check conflicting digit"
+      ],
+      "checked": false
+    },
+    {
+      "id": "3dad986a8b06",
+      "role": "s",
+      "page": 1,
+      "tag": "12",
+      "label": "12",
+      "maximum": null,
+      "read": "Q.12",
+      "row": "12",
+      "rect": [
+        0.0582428,
+        0.1949153,
+        0.8218164,
+        0.3160311
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "ccebd86d8b20",
+      "role": "s",
+      "page": 1,
+      "tag": "11",
+      "label": "11",
+      "maximum": null,
+      "read": "Q.11",
+      "row": "11",
+      "rect": [
+        0.041461,
+        0.3495763,
+        0.4323791,
+        0.4661017
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "a8cea2cadceb",
+      "role": "s",
+      "page": 1,
+      "tag": "15",
+      "label": "15",
+      "maximum": null,
+      "read": "Q.15",
+      "row": "15",
+      "rect": [
+        0.05923,
+        0.4975282,
+        0.4659427,
+        0.6147599
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "612e8776fbc5",
+      "role": "s",
+      "page": 1,
+      "tag": "14",
+      "label": "14",
+      "maximum": null,
+      "read": "Q.1 \u00b7 Q.14",
+      "row": "14",
+      "rect": [
+        0.0695953,
+        0.6497175,
+        0.5286278,
+        0.7687147
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "8a3d53def2de",
+      "role": "s",
+      "page": 1,
+      "tag": "13",
+      "label": "13",
+      "maximum": null,
+      "read": "Q.13 \u00b7 Q.1B",
+      "row": "13",
+      "rect": [
+        0.0528134,
+        0.7990819,
+        0.4871668,
+        0.9187853
+      ],
+      "review": [],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 2026,
+      "h": 2832,
+      "photo": true,
+      "notes": [
+        "Slight tilt corrected"
+      ],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 3.030999999959022
+}

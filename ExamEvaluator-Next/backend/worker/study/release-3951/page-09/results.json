@@ -1,0 +1,177 @@
+{
+  "tags": [
+    "III",
+    "II",
+    "V",
+    "IV",
+    "I",
+    "VI"
+  ],
+  "passed": [
+    "III",
+    "II",
+    "V",
+    "IV",
+    "I",
+    "VI"
+  ],
+  "scores": {
+    "III": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "II": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "V": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "IV": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "I": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "VI": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "879413d48c95",
+      "role": "s",
+      "page": 1,
+      "tag": "III",
+      "label": "III",
+      "maximum": null,
+      "read": "III.",
+      "row": "III",
+      "rect": [
+        0.0424242,
+        0.0478571,
+        0.8338384,
+        0.1764286
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "396d88694a2d",
+      "role": "s",
+      "page": 1,
+      "tag": "II",
+      "label": "II",
+      "maximum": null,
+      "read": "II.",
+      "row": "II",
+      "rect": [
+        0.0459596,
+        0.1985714,
+        0.5944444,
+        0.3225
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "644789195f6d",
+      "role": "s",
+      "page": 1,
+      "tag": "V",
+      "label": "V",
+      "maximum": null,
+      "read": "V.",
+      "row": "V",
+      "rect": [
+        0.0414141,
+        0.3471429,
+        0.6161616,
+        0.4778571
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "dd93179a5844",
+      "role": "s",
+      "page": 1,
+      "tag": "IV",
+      "label": "IV",
+      "maximum": null,
+      "read": "IV)",
+      "row": "IV",
+      "rect": [
+        0.0383838,
+        0.5046429,
+        0.5878788,
+        0.6235714
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "2fc754cca68a",
+      "role": "s",
+      "page": 1,
+      "tag": "I",
+      "label": "I",
+      "maximum": null,
+      "read": "I.",
+      "row": "I",
+      "rect": [
+        0.040404,
+        0.6571429,
+        0.480303,
+        0.7735714
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "b84f7f529fa6",
+      "role": "s",
+      "page": 1,
+      "tag": "VI",
+      "label": "VI",
+      "maximum": null,
+      "read": "VI.",
+      "row": "VI",
+      "rect": [
+        0.0358586,
+        0.8039286,
+        0.5388889,
+        0.9335714
+      ],
+      "review": [],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 1980,
+      "h": 2800,
+      "photo": true,
+      "notes": [],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 4.640999999945052
+}

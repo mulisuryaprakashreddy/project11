@@ -1,0 +1,16 @@
+These are synthetic papers. The rendered student pages use the Kalam typeface.
+The second student page has been turned 90 degrees. Use automatic columns.
+
+Question order and expected source
+A/1   first student page
+A/2   first student page, before A/1
+A/3   no student work
+A/4   first student page
+A/5/a first student page
+A/5/b no student work
+B/1   second student page
+B/2   second student page
+
+Check the whole square on A/3, grid on A/5/b, both sections starting at 1,
+and the section change in the official key. Templates with mixed layouts can
+require manual adjustment. No score should be assigned by the application.

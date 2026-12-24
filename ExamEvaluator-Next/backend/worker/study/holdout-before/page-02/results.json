@@ -1,0 +1,240 @@
+{
+  "tags": [
+    "7",
+    "4",
+    "8",
+    "2",
+    "3",
+    "1",
+    "6",
+    "5"
+  ],
+  "passed": [
+    "4",
+    "8",
+    "2",
+    "3",
+    "1",
+    "6",
+    "5"
+  ],
+  "scores": {
+    "4": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "8": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "2": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "3": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "1": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "6": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "5": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "95b7be8277d3",
+      "role": "s",
+      "page": 1,
+      "tag": "",
+      "label": "",
+      "maximum": null,
+      "read": "",
+      "row": null,
+      "rect": [
+        0.0556913,
+        0.0533895,
+        0.3678554,
+        0.1612223
+      ],
+      "review": [
+        "Possible continuation or unlabelled work"
+      ],
+      "checked": false
+    },
+    {
+      "id": "c86ae856b2cc",
+      "role": "s",
+      "page": 1,
+      "tag": "4",
+      "label": "4",
+      "maximum": null,
+      "read": "4.",
+      "row": "4",
+      "rect": [
+        0.037616,
+        0.2672989,
+        0.3453835,
+        0.3765367
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "7bb812294b7d",
+      "role": "s",
+      "page": 1,
+      "tag": "8",
+      "label": "8",
+      "maximum": null,
+      "read": "8)",
+      "row": "8",
+      "rect": [
+        0.037616,
+        0.4805058,
+        0.3238886,
+        0.5918511
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "66cc2f9f935a",
+      "role": "s",
+      "page": 1,
+      "tag": "2",
+      "label": "2",
+      "maximum": null,
+      "read": "2.",
+      "row": "2",
+      "rect": [
+        0.0268686,
+        0.6926589,
+        0.3380557,
+        0.8057604
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "0d2e1bee62f6",
+      "role": "s",
+      "page": 1,
+      "tag": "3",
+      "label": "3",
+      "maximum": null,
+      "read": "3) \u00b7 3) 2H2 + 02 \u00b7 3) 2H2 +02",
+      "row": "3",
+      "rect": [
+        0.5354177,
+        0.0544433,
+        0.8549096,
+        0.1598174
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "24bdd03c72d9",
+      "role": "s",
+      "page": 1,
+      "tag": "1",
+      "label": "1",
+      "maximum": null,
+      "read": "1.",
+      "row": "1",
+      "rect": [
+        0.531021,
+        0.2687039,
+        0.8441622,
+        0.3811029
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "ebaef9a2fff6",
+      "role": "s",
+      "page": 1,
+      "tag": "6",
+      "label": "6",
+      "maximum": null,
+      "read": "6.",
+      "row": "6",
+      "rect": [
+        0.518808,
+        0.4833158,
+        0.7938447,
+        0.5883386
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "760d84e8f520",
+      "role": "s",
+      "page": 1,
+      "tag": "5",
+      "label": "5",
+      "maximum": null,
+      "read": "5) \u00b7 5.",
+      "row": "5",
+      "rect": [
+        0.5105032,
+        0.6944152,
+        0.7586712,
+        0.7990868
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 2047,
+      "h": 2847,
+      "photo": true,
+      "notes": [
+        "Slight tilt corrected"
+      ],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 2.812999999965541
+}

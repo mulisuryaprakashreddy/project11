@@ -1,0 +1,177 @@
+{
+  "tags": [
+    "1/b",
+    "2/b",
+    "3/a",
+    "3/b",
+    "1/a",
+    "2/a"
+  ],
+  "passed": [
+    "1/b",
+    "2/b",
+    "3/a",
+    "3/b",
+    "1/a",
+    "2/a"
+  ],
+  "scores": {
+    "1/b": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "2/b": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "3/a": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "3/b": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "1/a": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "2/a": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "bc26c6b792fe",
+      "role": "s",
+      "page": 1,
+      "tag": "1/b",
+      "label": "1/b",
+      "maximum": null,
+      "read": "1b)",
+      "row": "1/b",
+      "rect": [
+        0.0363636,
+        0.0428571,
+        0.3686869,
+        0.1507143
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "6b92589acde8",
+      "role": "s",
+      "page": 1,
+      "tag": "2/b",
+      "label": "2/b",
+      "maximum": null,
+      "read": "2b)",
+      "row": "2/b",
+      "rect": [
+        0.0464646,
+        0.1507143,
+        0.4969697,
+        0.2614286
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "f01409a602bf",
+      "role": "s",
+      "page": 1,
+      "tag": "3/a",
+      "label": "3/a",
+      "maximum": null,
+      "read": "3a)",
+      "row": "3/a",
+      "rect": [
+        0.0580808,
+        0.2614286,
+        0.8333333,
+        0.375
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "6ff84e55b767",
+      "role": "s",
+      "page": 1,
+      "tag": "3/b",
+      "label": "3/b",
+      "maximum": null,
+      "read": "3b)",
+      "row": "3/b",
+      "rect": [
+        0.0439394,
+        0.375,
+        0.4994949,
+        0.4814286
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "427a6d278ed4",
+      "role": "s",
+      "page": 1,
+      "tag": "1/a",
+      "label": "1/a",
+      "maximum": null,
+      "read": "1a)",
+      "row": "1/a",
+      "rect": [
+        0.0429293,
+        0.4842857,
+        0.5050505,
+        0.5992857
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "da5a1a2da1a2",
+      "role": "s",
+      "page": 1,
+      "tag": "2/a",
+      "label": "2/a",
+      "maximum": null,
+      "read": "2a)",
+      "row": "2/a",
+      "rect": [
+        0.0580808,
+        0.5992857,
+        0.4762626,
+        0.7046429
+      ],
+      "review": [],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 1980,
+      "h": 2800,
+      "photo": true,
+      "notes": [],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 2.405999999959022
+}

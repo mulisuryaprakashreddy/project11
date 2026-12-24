@@ -1,0 +1,181 @@
+{
+  "tags": [
+    "2/b",
+    "2/a",
+    "3/a",
+    "3/b",
+    "1/b",
+    "1/a"
+  ],
+  "passed": [
+    "2/b",
+    "2/a",
+    "3/a",
+    "3/b",
+    "1/b",
+    "1/a"
+  ],
+  "scores": {
+    "2/b": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "2/a": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "3/a": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "3/b": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "1/b": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "1/a": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "04bfa8d91b21",
+      "role": "s",
+      "page": 1,
+      "tag": "2/b",
+      "label": "2/b",
+      "maximum": null,
+      "read": "2(b) \u00b7 2(6)",
+      "row": "2/b",
+      "rect": [
+        0.0409091,
+        0.0521429,
+        0.5535354,
+        0.1814286
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "80c04d79dcde",
+      "role": "s",
+      "page": 1,
+      "tag": "2/a",
+      "label": "2/a",
+      "maximum": null,
+      "read": "2(a)",
+      "row": "2/a",
+      "rect": [
+        0.0343434,
+        0.2028571,
+        0.3979798,
+        0.3228571
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "68d838da91ac",
+      "role": "s",
+      "page": 1,
+      "tag": "3/a",
+      "label": "3/a",
+      "maximum": null,
+      "read": "3(a)",
+      "row": "3/a",
+      "rect": [
+        0.0368687,
+        0.3567857,
+        0.5722222,
+        0.4860714
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "f587c7f4f7b4",
+      "role": "s",
+      "page": 1,
+      "tag": "3/b",
+      "label": "3/b",
+      "maximum": null,
+      "read": "3(b) \u00b7 3(6)",
+      "row": "3/b",
+      "rect": [
+        0.0363636,
+        0.5114286,
+        0.5156566,
+        0.6346429
+      ],
+      "review": [
+        "Verify handwritten label"
+      ],
+      "checked": false
+    },
+    {
+      "id": "2b5a70aba395",
+      "role": "s",
+      "page": 1,
+      "tag": "1/b",
+      "label": "1/b",
+      "maximum": null,
+      "read": "1(b) \u00b7 1(6)",
+      "row": "1/b",
+      "rect": [
+        0.0434343,
+        0.6596429,
+        0.5176768,
+        0.7835714
+      ],
+      "review": [
+        "Verify handwritten label"
+      ],
+      "checked": false
+    },
+    {
+      "id": "d2cc2170d3de",
+      "role": "s",
+      "page": 1,
+      "tag": "1/a",
+      "label": "1/a",
+      "maximum": null,
+      "read": "1(a)",
+      "row": "1/a",
+      "rect": [
+        0.0429293,
+        0.8128571,
+        0.8378788,
+        0.9460714
+      ],
+      "review": [],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 1980,
+      "h": 2800,
+      "photo": true,
+      "notes": [],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 2.484000000054948
+}

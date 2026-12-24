@@ -1,0 +1,247 @@
+{
+  "tags": [
+    "3",
+    "6",
+    "2",
+    "4",
+    "5",
+    "7",
+    "8",
+    "1"
+  ],
+  "passed": [
+    "3",
+    "6",
+    "2",
+    "4",
+    "5",
+    "7",
+    "8",
+    "1"
+  ],
+  "scores": {
+    "3": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "6": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "2": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "4": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "5": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "7": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "8": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "1": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "7fbb89938f02",
+      "role": "s",
+      "page": 1,
+      "tag": "3",
+      "label": "3",
+      "maximum": null,
+      "read": "3. \u00b7 3. \u00d7 + 6 = 14 \u00b7 3.x+6=14",
+      "row": "3",
+      "rect": [
+        0.0468127,
+        0.0492908,
+        0.3047809,
+        0.1609929
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "c9b954ad9e66",
+      "role": "s",
+      "page": 1,
+      "tag": "6",
+      "label": "6",
+      "maximum": null,
+      "read": "6.",
+      "row": "6",
+      "rect": [
+        0.0283865,
+        0.2666667,
+        0.3356574,
+        0.3762411
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "f8805e59a815",
+      "role": "s",
+      "page": 1,
+      "tag": "2",
+      "label": "2",
+      "maximum": null,
+      "read": "2.",
+      "row": "2",
+      "rect": [
+        0.0308765,
+        0.4780142,
+        0.4178287,
+        0.5950355
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "ed0b4a6646c3",
+      "role": "s",
+      "page": 1,
+      "tag": "4",
+      "label": "4",
+      "maximum": null,
+      "read": "4.",
+      "row": "4",
+      "rect": [
+        0.0393426,
+        0.6946809,
+        0.3889442,
+        0.8102837
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "d62916470251",
+      "role": "s",
+      "page": 1,
+      "tag": "5",
+      "label": "5",
+      "maximum": null,
+      "read": "5. \u00b7 5. Area = b x h \u00b7 5. Area=bxh/2",
+      "row": "5",
+      "rect": [
+        0.5368526,
+        0.0489362,
+        0.8675299,
+        0.162766
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "49ed7ac4a1e4",
+      "role": "s",
+      "page": 1,
+      "tag": "7",
+      "label": "7",
+      "maximum": null,
+      "read": "7.",
+      "row": "7",
+      "rect": [
+        0.5253984,
+        0.2634752,
+        0.9068725,
+        0.3776596
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "804fc8bd68a5",
+      "role": "s",
+      "page": 1,
+      "tag": "8",
+      "label": "8",
+      "maximum": null,
+      "read": "8.",
+      "row": "8",
+      "rect": [
+        0.5244024,
+        0.4780142,
+        0.9178287,
+        0.5960993
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "6bd938c91391",
+      "role": "s",
+      "page": 1,
+      "tag": "1",
+      "label": "1",
+      "maximum": null,
+      "read": "1.",
+      "row": "1",
+      "rect": [
+        0.5378486,
+        0.6960993,
+        0.9168327,
+        0.806383
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 2008,
+      "h": 2820,
+      "photo": true,
+      "notes": [
+        "Slight tilt corrected"
+      ],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 4.702999999979511
+}

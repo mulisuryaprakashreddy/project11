@@ -1,0 +1,180 @@
+{
+  "tags": [
+    "3/a",
+    "1/b",
+    "2/b",
+    "3/b",
+    "1/a",
+    "2/a"
+  ],
+  "passed": [
+    "3/a",
+    "1/b",
+    "2/b",
+    "3/b",
+    "1/a",
+    "2/a"
+  ],
+  "scores": {
+    "3/a": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "1/b": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "2/b": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "3/b": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "1/a": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "2/a": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "e078263cafb1",
+      "role": "s",
+      "page": 1,
+      "tag": "3/a",
+      "label": "3/a",
+      "maximum": null,
+      "read": "3(a)",
+      "row": "3/a",
+      "rect": [
+        0.0464646,
+        0.0475,
+        0.4752525,
+        0.1728571
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "d64f88f3af79",
+      "role": "s",
+      "page": 1,
+      "tag": "1/b",
+      "label": "1/b",
+      "maximum": null,
+      "read": "1(b) \u00b7 1(6) \u00b7 2(b)",
+      "row": "1/b",
+      "rect": [
+        0.0444444,
+        0.1967857,
+        0.8363636,
+        0.3242857
+      ],
+      "review": [
+        "Check conflicting digit",
+        "Verify subpart label"
+      ],
+      "checked": false
+    },
+    {
+      "id": "ce1efea9b1f2",
+      "role": "s",
+      "page": 1,
+      "tag": "2/b",
+      "label": "2/b",
+      "maximum": null,
+      "read": "2(b) \u00b7 2(6)",
+      "row": "2/b",
+      "rect": [
+        0.0378788,
+        0.3475,
+        0.5121212,
+        0.4728571
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "c79057762716",
+      "role": "s",
+      "page": 1,
+      "tag": "3/b",
+      "label": "3/b",
+      "maximum": null,
+      "read": "3(b) \u00b7 3(6)",
+      "row": "3/b",
+      "rect": [
+        0.0474747,
+        0.5042857,
+        0.5656566,
+        0.6389286
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "de387d2e2b62",
+      "role": "s",
+      "page": 1,
+      "tag": "1/a",
+      "label": "1/a",
+      "maximum": null,
+      "read": "1(a)",
+      "row": "1/a",
+      "rect": [
+        0.0368687,
+        0.6567857,
+        0.3989899,
+        0.7760714
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "778ab4fc6eb7",
+      "role": "s",
+      "page": 1,
+      "tag": "2/a",
+      "label": "2/a",
+      "maximum": null,
+      "read": "2(a)",
+      "row": "2/a",
+      "rect": [
+        0.0409091,
+        0.8082143,
+        0.5343434,
+        0.9360714
+      ],
+      "review": [],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 1980,
+      "h": 2800,
+      "photo": true,
+      "notes": [],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 3.047000000020489
+}

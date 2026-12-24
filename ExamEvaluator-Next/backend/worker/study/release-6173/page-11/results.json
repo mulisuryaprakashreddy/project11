@@ -1,0 +1,177 @@
+{
+  "tags": [
+    "2/a",
+    "1/a",
+    "3/b",
+    "3/a",
+    "2/b",
+    "1/b"
+  ],
+  "passed": [
+    "2/a",
+    "1/a",
+    "3/b",
+    "3/a",
+    "2/b",
+    "1/b"
+  ],
+  "scores": {
+    "2/a": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "1/a": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "3/b": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "3/a": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "2/b": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "1/b": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "45f4c133bf4f",
+      "role": "s",
+      "page": 1,
+      "tag": "2/a",
+      "label": "2/a",
+      "maximum": null,
+      "read": "2a)",
+      "row": "2/a",
+      "rect": [
+        0.0525253,
+        0.0396429,
+        0.479798,
+        0.1514286
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "7657dd6dd5b0",
+      "role": "s",
+      "page": 1,
+      "tag": "1/a",
+      "label": "1/a",
+      "maximum": null,
+      "read": "1a)",
+      "row": "1/a",
+      "rect": [
+        0.0626263,
+        0.1514286,
+        0.5136364,
+        0.2578571
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "7cde21ff464a",
+      "role": "s",
+      "page": 1,
+      "tag": "3/b",
+      "label": "3/b",
+      "maximum": null,
+      "read": "3b)",
+      "row": "3/b",
+      "rect": [
+        0.0570707,
+        0.2628571,
+        0.5090909,
+        0.3735714
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "cb2d2305ddca",
+      "role": "s",
+      "page": 1,
+      "tag": "3/a",
+      "label": "3/a",
+      "maximum": null,
+      "read": "3a)",
+      "row": "3/a",
+      "rect": [
+        0.0323232,
+        0.3735714,
+        0.3787879,
+        0.4821429
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "dee250a8b1cb",
+      "role": "s",
+      "page": 1,
+      "tag": "2/b",
+      "label": "2/b",
+      "maximum": null,
+      "read": "2b) \u00b7 2b \u00b7 26)",
+      "row": "2/b",
+      "rect": [
+        0.0373737,
+        0.4828571,
+        0.8343434,
+        0.6
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "0a48b6e711b6",
+      "role": "s",
+      "page": 1,
+      "tag": "1/b",
+      "label": "1/b",
+      "maximum": null,
+      "read": "1b)",
+      "row": "1/b",
+      "rect": [
+        0.0257576,
+        0.6,
+        0.4156566,
+        0.7060714
+      ],
+      "review": [],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 1980,
+      "h": 2800,
+      "photo": true,
+      "notes": [],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 2.3910000000614673
+}

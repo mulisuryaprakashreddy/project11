@@ -1,0 +1,248 @@
+{
+  "tags": [
+    "3",
+    "2",
+    "5",
+    "6",
+    "8",
+    "4",
+    "7",
+    "1"
+  ],
+  "passed": [
+    "3",
+    "2",
+    "5",
+    "6",
+    "8",
+    "4",
+    "7",
+    "1"
+  ],
+  "scores": {
+    "3": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "2": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "5": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "6": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "8": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "4": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "7": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "1": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "431c0deb02e4",
+      "role": "s",
+      "page": 1,
+      "tag": "3",
+      "label": "3",
+      "maximum": null,
+      "read": "3) \u00b7 3.",
+      "row": "3",
+      "rect": [
+        0.0158573,
+        0.0516449,
+        0.339445,
+        0.1623629
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "8163c8bb63a3",
+      "role": "s",
+      "page": 1,
+      "tag": "2",
+      "label": "2",
+      "maximum": null,
+      "read": "2) \u00b7 2.",
+      "row": "2",
+      "rect": [
+        0.0282458,
+        0.2649452,
+        0.3468781,
+        0.3721259
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "da6142caed92",
+      "role": "s",
+      "page": 1,
+      "tag": "5",
+      "label": "5",
+      "maximum": null,
+      "read": "5)",
+      "row": "5",
+      "rect": [
+        0.031219,
+        0.4796604,
+        0.3131814,
+        0.5900248
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "8b0ff5451ade",
+      "role": "s",
+      "page": 1,
+      "tag": "6",
+      "label": "6",
+      "maximum": null,
+      "read": "6) \u00b7 6\uff09",
+      "row": "6",
+      "rect": [
+        0.031219,
+        0.6961443,
+        0.2839445,
+        0.8061549
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "451e653f085b",
+      "role": "s",
+      "page": 1,
+      "tag": "8",
+      "label": "8",
+      "maximum": null,
+      "read": "8) \u00b7 8\uff09",
+      "row": "8",
+      "rect": [
+        0.5163528,
+        0.0509374,
+        0.8295342,
+        0.160948
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "a8c540519dba",
+      "role": "s",
+      "page": 1,
+      "tag": "4",
+      "label": "4",
+      "maximum": null,
+      "read": "4.",
+      "row": "4",
+      "rect": [
+        0.5193261,
+        0.2688362,
+        0.8444004,
+        0.376017
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "21d274b6a22d",
+      "role": "s",
+      "page": 1,
+      "tag": "7",
+      "label": "7",
+      "maximum": null,
+      "read": "7) \u00b7 ) \u00b7 7\uff09 \u00b7 7. \u00b7 7",
+      "row": "7",
+      "rect": [
+        0.5232904,
+        0.482844,
+        0.7948464,
+        0.5875486
+      ],
+      "review": [
+        "Verify handwritten label",
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "b3e5ae999295",
+      "role": "s",
+      "page": 1,
+      "tag": "1",
+      "label": "1",
+      "maximum": null,
+      "read": "1.",
+      "row": "1",
+      "rect": [
+        0.5232904,
+        0.6989742,
+        0.8171457,
+        0.8054475
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 2018,
+      "h": 2827,
+      "photo": true,
+      "notes": [
+        "Slight tilt corrected"
+      ],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 5.5
+}

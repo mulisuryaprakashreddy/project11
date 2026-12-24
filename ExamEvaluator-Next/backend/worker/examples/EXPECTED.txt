@@ -1,0 +1,26 @@
+PRACTICE EXAM • expected results after teacher review
+Use these three PDFs as inputs to the app being developed. No external service or real student is involved.
+
+01-questions.pdf • 1 page • native printed text
+02-key.pdf • 1 page • native printed text, answers deliberately out of order
+03-student-image-only.pdf • 3 pages • rendered images, no selectable text
+
+All questions are in Section A. The official key order is 2(a), 2(b), 1, 3.
+The teacher's table must stay in question order.
+
+Row     Maximum   Correct key content                Student source
+1       2         x = 8                              Lower part of page 2
+2(a)    3         Balanced chemical equation         Page 3
+2(b)    2         Conservation of atoms              No answer in any image
+3       3         Area = 6 square centimetres        Page 1 + upper sketch on page 2
+
+The Q3 question must contain a complete triangle with both dimensions. The sketch at the top of student page 2 has no label. The software may flag it. The teacher should attach it to Q3, above Q1's work on the same source page. Check that no work disappears.
+
+Q2(b) remains without a score until a human checks all pages. For an arithmetic test only, deliberately enter the example scores 2, 2.50, 0 and 2.50. The total must be 7/10. Clear the zero and make sure the grade becomes incomplete. These example scores are not grading recommendations.
+
+The student pages use computer-drawn text and shapes to test image-only PDF handling, grouping and UI corrections. They are not actual handwriting or photos. Pilot with authorized real samples separately. Never hard-code these expected results into the app.
+
+For a harder capture test, substitute 04-student-camera-simulation.pdf for
+03-student-image-only.pdf. Use Detailed mode and leave Align photos on.
+It has the same work with added perspective, shadow, compression and a dark
+background. The unlabelled sketch should be available for manual assignment.

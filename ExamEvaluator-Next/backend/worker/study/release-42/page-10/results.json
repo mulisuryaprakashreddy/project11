@@ -1,0 +1,245 @@
+{
+  "tags": [
+    "11",
+    "12",
+    "16",
+    "15",
+    "14",
+    "18",
+    "17",
+    "13"
+  ],
+  "passed": [
+    "11",
+    "12",
+    "16",
+    "15",
+    "14",
+    "18",
+    "17",
+    "13"
+  ],
+  "scores": {
+    "11": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "12": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "16": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "15": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "14": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "18": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "17": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "13": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "271d8a2c01a1",
+      "role": "s",
+      "page": 1,
+      "tag": "11",
+      "label": "11",
+      "maximum": null,
+      "read": "(11 \u00b7 11)\u00d7+6=14 \u00b7 (11)\u00d7+6=14",
+      "row": "11",
+      "rect": [
+        0.0358586,
+        0.0560714,
+        0.3060606,
+        0.1664286
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "5e657b2b4277",
+      "role": "s",
+      "page": 1,
+      "tag": "12",
+      "label": "12",
+      "maximum": null,
+      "read": "(12) \u00b7 12)2H2+ \u00b7 (12) 2H2+",
+      "row": "12",
+      "rect": [
+        0.0065657,
+        0.2717857,
+        0.3550505,
+        0.3842857
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "61368ec8b0ab",
+      "role": "s",
+      "page": 1,
+      "tag": "16",
+      "label": "16",
+      "maximum": null,
+      "read": "(16) \u00b7 (16) Trade incr \u00b7 (16) Trade incv",
+      "row": "16",
+      "rect": [
+        0.0262626,
+        0.4860714,
+        0.3777778,
+        0.6078571
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "aeb504a6d9f4",
+      "role": "s",
+      "page": 1,
+      "tag": "15",
+      "label": "15",
+      "maximum": null,
+      "read": "(15) \u00b7 (15) A meta \u00b7 (15)Ametak",
+      "row": "15",
+      "rect": [
+        0.0318182,
+        0.7060714,
+        0.4171717,
+        0.8235714
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "170f521753c7",
+      "role": "s",
+      "page": 1,
+      "tag": "14",
+      "label": "14",
+      "maximum": null,
+      "read": "(14 \u00b7 (14) Area=bxh/2 \u00b7 (14)Area=bxh/2",
+      "row": "14",
+      "rect": [
+        0.5323232,
+        0.0460714,
+        0.8863636,
+        0.1682143
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "408e804f68f0",
+      "role": "s",
+      "page": 1,
+      "tag": "18",
+      "label": "18",
+      "maximum": null,
+      "read": "(18) \u00b7 (18) Force = \u00b7 (18) Force=",
+      "row": "18",
+      "rect": [
+        0.5156566,
+        0.2671429,
+        0.8282828,
+        0.3803571
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "3f8faab0459c",
+      "role": "s",
+      "page": 1,
+      "tag": "17",
+      "label": "17",
+      "maximum": null,
+      "read": "(17) \u00b7 (17) Roots ab \u00b7 (17) Roots al",
+      "row": "17",
+      "rect": [
+        0.5237374,
+        0.4807143,
+        0.860101,
+        0.5942857
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "f82c014422d7",
+      "role": "s",
+      "page": 1,
+      "tag": "13",
+      "label": "13",
+      "maximum": null,
+      "read": "(13) \u00b7 (13) The \u00b7 (13) The r",
+      "row": "13",
+      "rect": [
+        0.5030303,
+        0.7,
+        0.8570707,
+        0.8157143
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 1980,
+      "h": 2800,
+      "photo": true,
+      "notes": [],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 4.327999999979511
+}

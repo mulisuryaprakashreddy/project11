@@ -1,0 +1,245 @@
+{
+  "tags": [
+    "5",
+    "4",
+    "1",
+    "7",
+    "6",
+    "8",
+    "3",
+    "2"
+  ],
+  "passed": [
+    "5",
+    "4",
+    "1",
+    "7",
+    "6",
+    "8",
+    "3",
+    "2"
+  ],
+  "scores": {
+    "5": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "4": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "1": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "7": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "6": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "8": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "3": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "2": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "ac62e2a7cb60",
+      "role": "s",
+      "page": 1,
+      "tag": "5",
+      "label": "5",
+      "maximum": null,
+      "read": "5.",
+      "row": "5",
+      "rect": [
+        0.0277778,
+        0.0464286,
+        0.4060606,
+        0.1621429
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "2c52c753e3bb",
+      "role": "s",
+      "page": 1,
+      "tag": "4",
+      "label": "4",
+      "maximum": null,
+      "read": "4. \u00b7 4. A met",
+      "row": "4",
+      "rect": [
+        0.0212121,
+        0.2703571,
+        0.429798,
+        0.3846429
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "b85e788009d1",
+      "role": "s",
+      "page": 1,
+      "tag": "1",
+      "label": "1",
+      "maximum": null,
+      "read": "1. \u00b7 1. Area= b \u00b7 1. Area=b",
+      "row": "1",
+      "rect": [
+        0.0343434,
+        0.4810714,
+        0.3883838,
+        0.6039286
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "d8a32c4d7610",
+      "role": "s",
+      "page": 1,
+      "tag": "7",
+      "label": "7",
+      "maximum": null,
+      "read": "7.",
+      "row": "7",
+      "rect": [
+        0.0363636,
+        0.6989286,
+        0.4570707,
+        0.8225
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "cfb67c9bc886",
+      "role": "s",
+      "page": 1,
+      "tag": "6",
+      "label": "6",
+      "maximum": null,
+      "read": "6.",
+      "row": "6",
+      "rect": [
+        0.5252525,
+        0.0464286,
+        0.7964646,
+        0.1585714
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "e1bb7e8b443e",
+      "role": "s",
+      "page": 1,
+      "tag": "8",
+      "label": "8",
+      "maximum": null,
+      "read": "8.",
+      "row": "8",
+      "rect": [
+        0.5368687,
+        0.2557143,
+        0.8914141,
+        0.3792857
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "d5755854c4f0",
+      "role": "s",
+      "page": 1,
+      "tag": "3",
+      "label": "3",
+      "maximum": null,
+      "read": "3.",
+      "row": "3",
+      "rect": [
+        0.5217172,
+        0.4796429,
+        0.8934343,
+        0.5914286
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "bb03ad043370",
+      "role": "s",
+      "page": 1,
+      "tag": "2",
+      "label": "2",
+      "maximum": null,
+      "read": "2. \u00b7 2. Force",
+      "row": "2",
+      "rect": [
+        0.5338384,
+        0.6978571,
+        0.8616162,
+        0.8092857
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 1980,
+      "h": 2800,
+      "photo": true,
+      "notes": [],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 5.358999999938533
+}

@@ -1,0 +1,180 @@
+{
+  "tags": [
+    "3",
+    "6",
+    "1",
+    "2",
+    "4",
+    "5"
+  ],
+  "passed": [
+    "3",
+    "6",
+    "1",
+    "2",
+    "4",
+    "5"
+  ],
+  "scores": {
+    "3": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "6": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "1": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "2": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "4": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "5": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "42ebe5650d23",
+      "role": "s",
+      "page": 1,
+      "tag": "3",
+      "label": "3",
+      "maximum": null,
+      "read": "3)",
+      "row": "3",
+      "rect": [
+        0.0454545,
+        0.0467857,
+        0.8333333,
+        0.1735714
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "424bd2aa37bb",
+      "role": "s",
+      "page": 1,
+      "tag": "6",
+      "label": "6",
+      "maximum": null,
+      "read": "6.",
+      "row": "6",
+      "rect": [
+        0.0419192,
+        0.1957143,
+        0.5777778,
+        0.3246429
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "ffa4e0cc348e",
+      "role": "s",
+      "page": 1,
+      "tag": "1",
+      "label": "1",
+      "maximum": null,
+      "read": "1.",
+      "row": "1",
+      "rect": [
+        0.0484848,
+        0.3496429,
+        0.6146465,
+        0.4767857
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "d6947ba68408",
+      "role": "s",
+      "page": 1,
+      "tag": "2",
+      "label": "2",
+      "maximum": null,
+      "read": "2)",
+      "row": "2",
+      "rect": [
+        0.0429293,
+        0.5010714,
+        0.6373737,
+        0.6314286
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "9920239f69ef",
+      "role": "s",
+      "page": 1,
+      "tag": "4",
+      "label": "4",
+      "maximum": null,
+      "read": "4.",
+      "row": "4",
+      "rect": [
+        0.039899,
+        0.6603571,
+        0.5035354,
+        0.7785714
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "3c8124fb2525",
+      "role": "s",
+      "page": 1,
+      "tag": "5",
+      "label": "5",
+      "maximum": null,
+      "read": "5.",
+      "row": "5",
+      "rect": [
+        0.0419192,
+        0.8057143,
+        0.5419192,
+        0.9321429
+      ],
+      "review": [],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 1980,
+      "h": 2800,
+      "photo": true,
+      "notes": [
+        "Orientation corrected 180\u00b0 CCW",
+        "Verify the 180 degree rotation against Original."
+      ],
+      "angle": 180,
+      "page": 1
+    }
+  ],
+  "seconds": 4.219000000040978
+}

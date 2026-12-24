@@ -1,0 +1,7 @@
+*.onnx -filter -diff -merge -text
+*.enc -filter -diff -merge -text
+*.npz -text
+*.dll -text
+*.exe -text
+*.pdf -text
+*.png -text

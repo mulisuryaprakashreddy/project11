@@ -1,0 +1,245 @@
+{
+  "tags": [
+    "5",
+    "8",
+    "1",
+    "4",
+    "7",
+    "2",
+    "6",
+    "3"
+  ],
+  "passed": [
+    "5",
+    "8",
+    "1",
+    "4",
+    "7",
+    "2",
+    "6",
+    "3"
+  ],
+  "scores": {
+    "5": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "8": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "1": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "4": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "7": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "2": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "6": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "3": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "9c01be620542",
+      "role": "s",
+      "page": 1,
+      "tag": "5",
+      "label": "5",
+      "maximum": null,
+      "read": "5.",
+      "row": "5",
+      "rect": [
+        0.0328283,
+        0.0478571,
+        0.4267677,
+        0.1639286
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "adc3cb3feea8",
+      "role": "s",
+      "page": 1,
+      "tag": "8",
+      "label": "8",
+      "maximum": null,
+      "read": "8.",
+      "row": "8",
+      "rect": [
+        0.0318182,
+        0.2678571,
+        0.2843434,
+        0.3760714
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "8dd8b1bcc7b2",
+      "role": "s",
+      "page": 1,
+      "tag": "1",
+      "label": "1",
+      "maximum": null,
+      "read": "1.",
+      "row": "1",
+      "rect": [
+        0.0176768,
+        0.4803571,
+        0.4212121,
+        0.5992857
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "a7e5b8de8a18",
+      "role": "s",
+      "page": 1,
+      "tag": "4",
+      "label": "4",
+      "maximum": null,
+      "read": "4. \u00b7 4. f",
+      "row": "4",
+      "rect": [
+        0.0363636,
+        0.6985714,
+        0.4025253,
+        0.8164286
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "c06e7d4ed59a",
+      "role": "s",
+      "page": 1,
+      "tag": "7",
+      "label": "7",
+      "maximum": null,
+      "read": "7.",
+      "row": "7",
+      "rect": [
+        0.5217172,
+        0.0457143,
+        0.919697,
+        0.16
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "bbdf655efc46",
+      "role": "s",
+      "page": 1,
+      "tag": "2",
+      "label": "2",
+      "maximum": null,
+      "read": "2. \u00b7 2. Roots a",
+      "row": "2",
+      "rect": [
+        0.540404,
+        0.2603571,
+        0.9121212,
+        0.38
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "b8e765a0cd30",
+      "role": "s",
+      "page": 1,
+      "tag": "6",
+      "label": "6",
+      "maximum": null,
+      "read": "6.",
+      "row": "6",
+      "rect": [
+        0.5333333,
+        0.4771429,
+        0.9313131,
+        0.5946429
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "3f2416084381",
+      "role": "s",
+      "page": 1,
+      "tag": "3",
+      "label": "3",
+      "maximum": null,
+      "read": "3. \u00b7 3. F",
+      "row": "3",
+      "rect": [
+        0.5414141,
+        0.6989286,
+        0.8747475,
+        0.8117857
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 1980,
+      "h": 2800,
+      "photo": true,
+      "notes": [],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 4.421999999904074
+}

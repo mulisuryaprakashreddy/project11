@@ -1,0 +1,246 @@
+{
+  "tags": [
+    "3",
+    "7",
+    "6",
+    "8",
+    "5",
+    "4",
+    "2",
+    "1"
+  ],
+  "passed": [
+    "3",
+    "7",
+    "6",
+    "8",
+    "5",
+    "4",
+    "2",
+    "1"
+  ],
+  "scores": {
+    "3": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "7": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "6": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "8": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "5": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "4": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "2": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "1": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "4c03a65748f1",
+      "role": "s",
+      "page": 1,
+      "tag": "3",
+      "label": "3",
+      "maximum": null,
+      "read": "Q3. \u00b7 Q3. Area = b x  \u00b7 Q3. Area=bxh/2",
+      "row": "3",
+      "rect": [
+        0.0186869,
+        0.0332143,
+        0.3272727,
+        0.1517857
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "5667337cc570",
+      "role": "s",
+      "page": 1,
+      "tag": "7",
+      "label": "7",
+      "maximum": null,
+      "read": "Q.7. \u00b7 Q7. \u00b7 Q7. Roots ab \u00b7 Q7. Roots al",
+      "row": "7",
+      "rect": [
+        0.0181818,
+        0.2521429,
+        0.3181818,
+        0.3657143
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "c2ae5d2459dc",
+      "role": "s",
+      "page": 1,
+      "tag": "6",
+      "label": "6",
+      "maximum": null,
+      "read": "Q6. \u00b7 Q4. \u00b7 Q6. Trade in",
+      "row": "6",
+      "rect": [
+        0.0186869,
+        0.4675,
+        0.3474747,
+        0.585
+      ],
+      "review": [
+        "Check conflicting digit",
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "5c5eccc3a5ee",
+      "role": "s",
+      "page": 1,
+      "tag": "8",
+      "label": "8",
+      "maximum": null,
+      "read": "Q8. \u00b7 Q8. x + 6= \u00b7 Q8.x+6",
+      "row": "8",
+      "rect": [
+        0.0171717,
+        0.6860714,
+        0.2434343,
+        0.7996429
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "6c7c89c74351",
+      "role": "s",
+      "page": 1,
+      "tag": "5",
+      "label": "5",
+      "maximum": null,
+      "read": "Q5. \u00b7 Q5. 2H2 +02 \u00b7 Q5. 2H2+02",
+      "row": "5",
+      "rect": [
+        0.5166667,
+        0.0367857,
+        0.8353535,
+        0.1535714
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "a01d03170c76",
+      "role": "s",
+      "page": 1,
+      "tag": "4",
+      "label": "4",
+      "maximum": null,
+      "read": "Q4. \u00b7 Q4. A metapl",
+      "row": "4",
+      "rect": [
+        0.5212121,
+        0.2582143,
+        0.8429293,
+        0.3764286
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "cd3f2f7e5bb0",
+      "role": "s",
+      "page": 1,
+      "tag": "2",
+      "label": "2",
+      "maximum": null,
+      "read": "Q2. \u00b7 Q2. The riv \u00b7 Q2. The rin",
+      "row": "2",
+      "rect": [
+        0.5191919,
+        0.4739286,
+        0.8232323,
+        0.5882143
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "a1531226a799",
+      "role": "s",
+      "page": 1,
+      "tag": "1",
+      "label": "1",
+      "maximum": null,
+      "read": "Q1. \u00b7 Q1. Force =",
+      "row": "1",
+      "rect": [
+        0.520202,
+        0.6932143,
+        0.7949495,
+        0.8064286
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 1980,
+      "h": 2800,
+      "photo": true,
+      "notes": [],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 4.062999999965541
+}

@@ -1,0 +1,245 @@
+{
+  "tags": [
+    "15",
+    "16",
+    "11",
+    "18",
+    "13",
+    "17",
+    "14",
+    "12"
+  ],
+  "passed": [
+    "15",
+    "16",
+    "11",
+    "18",
+    "13",
+    "17",
+    "14",
+    "12"
+  ],
+  "scores": {
+    "15": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "16": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "11": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "18": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "13": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "17": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "14": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "12": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "a71561a893e2",
+      "role": "s",
+      "page": 1,
+      "tag": "15",
+      "label": "15",
+      "maximum": null,
+      "read": "(15 \u00b7 (15)Area=bxh/2",
+      "row": "15",
+      "rect": [
+        0.0383838,
+        0.0492857,
+        0.3919192,
+        0.1717857
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "0498859940e0",
+      "role": "s",
+      "page": 1,
+      "tag": "16",
+      "label": "16",
+      "maximum": null,
+      "read": "(16) \u00b7 (16)\u00d7+6",
+      "row": "16",
+      "rect": [
+        0.0131313,
+        0.2707143,
+        0.2833333,
+        0.3835714
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "cf0ee674ab3c",
+      "role": "s",
+      "page": 1,
+      "tag": "11",
+      "label": "11",
+      "maximum": null,
+      "read": "(11) \u00b7 (11) The river \u00b7 (11)The river",
+      "row": "11",
+      "rect": [
+        0.0272727,
+        0.4867857,
+        0.3792929,
+        0.6032143
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "e948469e5760",
+      "role": "s",
+      "page": 1,
+      "tag": "18",
+      "label": "18",
+      "maximum": null,
+      "read": "(18) \u00b7 (18) Trade in \u00b7 (18) Trade ind",
+      "row": "18",
+      "rect": [
+        0.010101,
+        0.7017857,
+        0.3616162,
+        0.8232143
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "e96dad0319f0",
+      "role": "s",
+      "page": 1,
+      "tag": "13",
+      "label": "13",
+      "maximum": null,
+      "read": "(13) \u00b7 (13) Roots abso",
+      "row": "13",
+      "rect": [
+        0.5353535,
+        0.0471429,
+        0.8555556,
+        0.1635714
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "2279f70209d5",
+      "role": "s",
+      "page": 1,
+      "tag": "17",
+      "label": "17",
+      "maximum": null,
+      "read": "(17) \u00b7 (17) Force =",
+      "row": "17",
+      "rect": [
+        0.5313131,
+        0.2671429,
+        0.8308081,
+        0.3782143
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "dac71dc025e6",
+      "role": "s",
+      "page": 1,
+      "tag": "14",
+      "label": "14",
+      "maximum": null,
+      "read": "(14) \u00b7 (14) A metaph",
+      "row": "14",
+      "rect": [
+        0.5116162,
+        0.4785714,
+        0.8722222,
+        0.6017857
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "49ebe17eb928",
+      "role": "s",
+      "page": 1,
+      "tag": "12",
+      "label": "12",
+      "maximum": null,
+      "read": "(12) \u00b7 (12) 2H2 + \u00b7 (12) 2H2+",
+      "row": "12",
+      "rect": [
+        0.5388889,
+        0.7,
+        0.8873737,
+        0.815
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 1980,
+      "h": 2800,
+      "photo": true,
+      "notes": [],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 4.265999999945052
+}

@@ -1,0 +1,94 @@
+.accountLink {
+  display: block;
+  text-align: center;
+  color: var(--link);
+  margin-top: 20px;
+  font-weight: 600;
+  text-underline-offset: 4px;
+}
+main.registration {
+  width: min(94%, 490px);
+  margin: 5vh auto;
+  padding: 0 8px;
+}
+.registration > .logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+.registration .panel,
+.accountDialog {
+  padding: clamp(18px, 4vw, 34px);
+  border-radius: 18px;
+}
+.teacherForm {
+  display: grid;
+  gap: 14px;
+  margin-top: 18px;
+}
+.teacherForm label {
+  display: grid;
+  gap: 5px;
+}
+.teacherForm small {
+  font-weight: 400;
+}
+.teacherForm input {
+  width: 100%;
+}
+.teacherForm button {
+  margin-top: 6px;
+}
+.adminPage {
+  width: min(94%, 1050px);
+  margin: 7vh auto;
+}
+.adminPage h1 span {
+  display: inline-block;
+  color: var(--link);
+  font-size: 18px;
+  vertical-align: middle;
+  background: #12254b;
+  padding: 3px 10px;
+  border-radius: 10px;
+}
+.adminPage .listFrame {
+  overflow: auto;
+}
+.adminPage td {
+  overflow-wrap: anywhere;
+}
+.adminPage td:nth-child(3) {
+  white-space: nowrap;
+}
+.adminPage [role="status"] {
+  color: #8fdcc4;
+}
+.accountDialog {
+  width: min(94%, 465px);
+  overflow-wrap: anywhere;
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+.accountDialog::backdrop {
+  background: #030812c9;
+}
+.accountDialog .bar:first-child {
+  margin-top: 0;
+}
+.adminPage .danger,
+.accountDialog .danger {
+  color: #ffb5bb;
+  border-color: #653343;
+  background: #301824;
+}
+.adminPage .danger:hover,
+.accountDialog .danger:hover {
+  background: #552032;
+}
+.teacherForm [role="alert"],
+.adminPage [role="alert"] {
+  color: #ffb5bb;
+  margin: 0;
+}

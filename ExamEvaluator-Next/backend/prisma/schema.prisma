@@ -1,0 +1,47 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  TEACHER
+  ADMIN
+}
+
+model User {
+  id           String       @id @default(cuid())
+  username     String       @unique
+  name         String
+  passwordHash String
+  role         Role         @default(TEACHER)
+  createdAt    DateTime     @default(now())
+  evaluations  Evaluation[]
+}
+
+model Evaluation {
+  ownerId    String?
+  owner      User?        @relation(fields: [ownerId], references: [id], onDelete: SetNull)
+  id         String       @id @db.VarChar(16)
+  examId     String?      @db.VarChar(16)
+  parent     Evaluation?  @relation("Roster", fields: [examId], references: [id], onDelete: Restrict)
+  students   Evaluation[] @relation("Roster")
+  options    Json
+  hasStudent Boolean
+  status     String
+  revision   Int          @default(0)
+  state      Json?
+  advice     Json         @default("{}")
+  updatedAt  DateTime     @updatedAt
+
+  @@index([ownerId])
+  @@index([examId])
+}
+
+model ImportRecord {
+  name      String   @id
+  createdAt DateTime @default(now())
+}

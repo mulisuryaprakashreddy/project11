@@ -1,0 +1,47 @@
+{
+  "tags": [
+    "1/a",
+    "3/b",
+    "2/a",
+    "2/b",
+    "3/a",
+    "1/b"
+  ],
+  "passed": [],
+  "scores": {},
+  "regions": [
+    {
+      "id": "e7f6f3cab626",
+      "role": "s",
+      "page": 1,
+      "tag": "",
+      "label": "",
+      "maximum": null,
+      "read": "",
+      "row": null,
+      "rect": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "review": [
+        "No reliable handwritten label"
+      ],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 1980,
+      "h": 2860,
+      "photo": true,
+      "notes": [
+        "Writing levelled by -1.7\u00b0. Check against Original."
+      ],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 3.0
+}

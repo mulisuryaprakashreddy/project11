@@ -1,0 +1,247 @@
+{
+  "tags": [
+    "1",
+    "7",
+    "2",
+    "5",
+    "8",
+    "6",
+    "4",
+    "3"
+  ],
+  "passed": [
+    "1",
+    "7",
+    "2",
+    "5",
+    "8",
+    "6",
+    "4",
+    "3"
+  ],
+  "scores": {
+    "1": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "7": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "2": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "5": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "8": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "6": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "4": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "3": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "7bccf0013a77",
+      "role": "s",
+      "page": 1,
+      "tag": "1",
+      "label": "1",
+      "maximum": null,
+      "read": "1) \u00b7 1.",
+      "row": "1",
+      "rect": [
+        0.046101,
+        0.0566702,
+        0.3227072,
+        0.1590989
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "b51136d5784c",
+      "role": "s",
+      "page": 1,
+      "tag": "7",
+      "label": "7",
+      "maximum": null,
+      "read": "7) \u00b7 7 \u00b7 7.",
+      "row": "7",
+      "rect": [
+        0.0377636,
+        0.2664555,
+        0.3393821,
+        0.3706441
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "e81f8d2b27ef",
+      "role": "s",
+      "page": 1,
+      "tag": "2",
+      "label": "2",
+      "maximum": null,
+      "read": "2.",
+      "row": "2",
+      "rect": [
+        0.0377636,
+        0.4839845,
+        0.3692987,
+        0.595213
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "f97674061918",
+      "role": "s",
+      "page": 1,
+      "tag": "5",
+      "label": "5",
+      "maximum": null,
+      "read": "5) \u00b7 5.",
+      "row": "5",
+      "rect": [
+        0.0250123,
+        0.6979937,
+        0.3526238,
+        0.8039423
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "ec1859366384",
+      "role": "s",
+      "page": 1,
+      "tag": "8",
+      "label": "8",
+      "maximum": null,
+      "read": "8)",
+      "row": "8",
+      "rect": [
+        0.5375184,
+        0.0517423,
+        0.7984306,
+        0.156987
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "35de86431c45",
+      "role": "s",
+      "page": 1,
+      "tag": "6",
+      "label": "6",
+      "maximum": null,
+      "read": "6)",
+      "row": "6",
+      "rect": [
+        0.5272192,
+        0.2671595,
+        0.8160863,
+        0.3797958
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "8a61d5156896",
+      "role": "s",
+      "page": 1,
+      "tag": "4",
+      "label": "4",
+      "maximum": null,
+      "read": "4. \u00b7 4) \u00b7 4\uff09",
+      "row": "4",
+      "rect": [
+        0.5149583,
+        0.4780007,
+        0.8141246,
+        0.5878212
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "0805cf77ea46",
+      "role": "s",
+      "page": 1,
+      "tag": "3",
+      "label": "3",
+      "maximum": null,
+      "read": "3) \u00b7 3\uff09 \u00b7 3.",
+      "row": "3",
+      "rect": [
+        0.5169201,
+        0.6944738,
+        0.8317803,
+        0.8032383
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 2039,
+      "h": 2841,
+      "photo": true,
+      "notes": [
+        "Slight tilt corrected"
+      ],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 4.921999999904074
+}

@@ -1,0 +1,45 @@
+{
+  "tags": [
+    "1/b",
+    "2/b",
+    "3/a",
+    "3/b",
+    "1/a",
+    "2/a"
+  ],
+  "passed": [],
+  "scores": {},
+  "regions": [
+    {
+      "id": "ff554f130766",
+      "role": "s",
+      "page": 1,
+      "tag": "",
+      "label": "",
+      "maximum": null,
+      "read": "",
+      "row": null,
+      "rect": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "review": [
+        "No reliable handwritten label"
+      ],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 1980,
+      "h": 2800,
+      "photo": true,
+      "notes": [],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 4.842999999993481
+}

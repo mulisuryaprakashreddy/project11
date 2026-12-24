@@ -1,0 +1,62 @@
+[
+  {
+    "id": "f08f5a1555d6",
+    "role": "s",
+    "page": 1,
+    "tag": "7/a",
+    "label": "7/a",
+    "maximum": null,
+    "read": "7(a)",
+    "row": "7/a",
+    "rect": [
+      0.0484848,
+      0.6628571,
+      0.8005051,
+      0.9421429
+    ],
+    "review": [
+      "Check continuation on next page",
+      "Multiple fragments"
+    ],
+    "checked": false
+  },
+  {
+    "id": "26138d01641c",
+    "role": "s",
+    "page": 2,
+    "tag": "7/a",
+    "label": "7/a",
+    "maximum": null,
+    "read": "",
+    "row": "7/a",
+    "rect": [
+      0.2020202,
+      0.0389286,
+      0.6691919,
+      0.1367857
+    ],
+    "review": [
+      "Verify continuation from preceding page",
+      "Repeated answer or continuation"
+    ],
+    "checked": false
+  },
+  {
+    "id": "dbef10fff9ef",
+    "role": "s",
+    "page": 2,
+    "tag": "7/b",
+    "label": "7/b",
+    "maximum": null,
+    "read": "7(b) \u00b7 7(6)",
+    "row": "7/b",
+    "rect": [
+      0.0484848,
+      0.2157143,
+      0.8484848,
+      0.2628571
+    ],
+    "review": [],
+    "checked": false
+  }
+]

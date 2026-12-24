@@ -1,0 +1,245 @@
+{
+  "tags": [
+    "18",
+    "15",
+    "17",
+    "13",
+    "12",
+    "16",
+    "14",
+    "11"
+  ],
+  "passed": [
+    "18",
+    "15",
+    "17",
+    "13",
+    "12",
+    "16",
+    "14",
+    "11"
+  ],
+  "scores": {
+    "18": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "15": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "17": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "13": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "12": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "16": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "14": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "11": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "25ceddb25cea",
+      "role": "s",
+      "page": 1,
+      "tag": "18",
+      "label": "18",
+      "maximum": null,
+      "read": "(18 \u00b7 (18)Force = mxa \u00b7 (18)Force=mxa",
+      "row": "18",
+      "rect": [
+        0.0323232,
+        0.0535714,
+        0.3373737,
+        0.1667857
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "cfb4e6f078fd",
+      "role": "s",
+      "page": 1,
+      "tag": "15",
+      "label": "15",
+      "maximum": null,
+      "read": "(15) \u00b7 (15) The river ",
+      "row": "15",
+      "rect": [
+        0.0171717,
+        0.2642857,
+        0.3439394,
+        0.3792857
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "d4cdd0bd61c1",
+      "role": "s",
+      "page": 1,
+      "tag": "17",
+      "label": "17",
+      "maximum": null,
+      "read": "(17) \u00b7 (17) 2H2 + 0 \u00b7 (17) 2H2 +O",
+      "row": "17",
+      "rect": [
+        0.0080808,
+        0.4857143,
+        0.3479798,
+        0.5967857
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "6587132237b5",
+      "role": "s",
+      "page": 1,
+      "tag": "13",
+      "label": "13",
+      "maximum": null,
+      "read": "(13) \u00b7 (13) Trade in",
+      "row": "13",
+      "rect": [
+        0.010101,
+        0.7010714,
+        0.3828283,
+        0.8221429
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "3eee0adeee41",
+      "role": "s",
+      "page": 1,
+      "tag": "12",
+      "label": "12",
+      "maximum": null,
+      "read": "(12) \u00b7 (12)Area =bxh/2 \u00b7 (12)Area=bxh/2",
+      "row": "12",
+      "rect": [
+        0.5111111,
+        0.0510714,
+        0.8626263,
+        0.1714286
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "710754c111eb",
+      "role": "s",
+      "page": 1,
+      "tag": "16",
+      "label": "16",
+      "maximum": null,
+      "read": "(16) \u00b7 (16) Roots \u00b7 (16) Roots a",
+      "row": "16",
+      "rect": [
+        0.5176768,
+        0.2671429,
+        0.8585859,
+        0.3839286
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "d6101468bf4f",
+      "role": "s",
+      "page": 1,
+      "tag": "14",
+      "label": "14",
+      "maximum": null,
+      "read": "(14) \u00b7 14x+6= \u00b7 (14)x+6=",
+      "row": "14",
+      "rect": [
+        0.5186869,
+        0.4828571,
+        0.7747475,
+        0.5946429
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "d7a5df698036",
+      "role": "s",
+      "page": 1,
+      "tag": "11",
+      "label": "11",
+      "maximum": null,
+      "read": "(11) \u00b7 (11) A meta \u00b7 (11) A meto",
+      "row": "11",
+      "rect": [
+        0.5328283,
+        0.7010714,
+        0.9030303,
+        0.82
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 1980,
+      "h": 2800,
+      "photo": true,
+      "notes": [],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 4.60999999998603
+}

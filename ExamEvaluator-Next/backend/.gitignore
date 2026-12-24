@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+.postgres
+.init-password
+*.log
+worker/.teacher
+worker/.venv
+worker/data
+__pycache__
+*.part

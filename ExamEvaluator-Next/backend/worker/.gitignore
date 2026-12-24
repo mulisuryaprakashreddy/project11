@@ -1,0 +1,12 @@
+.teacher
+.env*
+.venv*/
+data/
+local_ai/
+examples/teacher-demo/
+study/
+__pycache__/
+*.pyc
+*.log
+.ruff_cache/
+.pytest_cache/

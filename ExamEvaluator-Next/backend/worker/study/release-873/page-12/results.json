@@ -1,0 +1,177 @@
+{
+  "tags": [
+    "3",
+    "5",
+    "1",
+    "4",
+    "6",
+    "2"
+  ],
+  "passed": [
+    "3",
+    "5",
+    "1",
+    "4",
+    "6",
+    "2"
+  ],
+  "scores": {
+    "3": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "5": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "1": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "4": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "6": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "2": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "9c16609184ef",
+      "role": "s",
+      "page": 1,
+      "tag": "3",
+      "label": "3",
+      "maximum": null,
+      "read": "Ans \u00b7 An \u00b7 AnS. 3 \u00b7 Ans.3",
+      "row": "3",
+      "rect": [
+        0.0464646,
+        0.0489286,
+        0.4843434,
+        0.1639286
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "e81f6cc964c8",
+      "role": "s",
+      "page": 1,
+      "tag": "5",
+      "label": "5",
+      "maximum": null,
+      "read": "Ans. \u00b7 AnS. 5 \u00b7 Ans.5",
+      "row": "5",
+      "rect": [
+        0.0353535,
+        0.1982143,
+        0.439899,
+        0.3178571
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "e91cdb478b22",
+      "role": "s",
+      "page": 1,
+      "tag": "1",
+      "label": "1",
+      "maximum": null,
+      "read": "Ans \u00b7 AnS. 1 \u00b7 AnS.1",
+      "row": "1",
+      "rect": [
+        0.039899,
+        0.355,
+        0.8348485,
+        0.4753571
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "47c10973134a",
+      "role": "s",
+      "page": 1,
+      "tag": "4",
+      "label": "4",
+      "maximum": null,
+      "read": "An \u00b7 AnS. 4 X \u00b7 AnS.4 x",
+      "row": "4",
+      "rect": [
+        0.0484848,
+        0.5103571,
+        0.4257576,
+        0.6232143
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "9e5f6de16546",
+      "role": "s",
+      "page": 1,
+      "tag": "6",
+      "label": "6",
+      "maximum": null,
+      "read": "An \u00b7 Ans. 6 \u00b7 AnS.6",
+      "row": "6",
+      "rect": [
+        0.0540404,
+        0.6589286,
+        0.4474747,
+        0.7732143
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "a230df496d4a",
+      "role": "s",
+      "page": 1,
+      "tag": "2",
+      "label": "2",
+      "maximum": null,
+      "read": "Al \u00b7 A1 \u00b7 A \u00b7 AnS. 2 A \u00b7 AnS.2 A",
+      "row": "2",
+      "rect": [
+        0.0257576,
+        0.8171429,
+        0.5191919,
+        0.93
+      ],
+      "review": [],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 1980,
+      "h": 2800,
+      "photo": true,
+      "notes": [],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 3.265999999945052
+}

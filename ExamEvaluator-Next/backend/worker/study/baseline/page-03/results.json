@@ -1,0 +1,179 @@
+{
+  "tags": [
+    "3",
+    "5",
+    "1",
+    "6",
+    "2",
+    "4"
+  ],
+  "passed": [
+    "3",
+    "5",
+    "1",
+    "6",
+    "2",
+    "4"
+  ],
+  "scores": {
+    "3": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "5": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "1": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "6": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "2": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "4": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "0134515d197a",
+      "role": "s",
+      "page": 1,
+      "tag": "3",
+      "label": "3",
+      "maximum": null,
+      "read": "Q3.",
+      "row": "3",
+      "rect": [
+        0.0407352,
+        0.0545519,
+        0.5926478,
+        0.1650726
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "c8dba7421f25",
+      "role": "s",
+      "page": 1,
+      "tag": "5",
+      "label": "5",
+      "maximum": null,
+      "read": "Q5.",
+      "row": "5",
+      "rect": [
+        0.0397417,
+        0.1650726,
+        0.3989071,
+        0.2699256
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "0d479f095914",
+      "role": "s",
+      "page": 1,
+      "tag": "1",
+      "label": "1",
+      "maximum": null,
+      "read": "Q1.",
+      "row": "1",
+      "rect": [
+        0.0427223,
+        0.2709883,
+        0.5007452,
+        0.3800921
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "9a23ab7fe44c",
+      "role": "s",
+      "page": 1,
+      "tag": "6",
+      "label": "6",
+      "maximum": null,
+      "read": "Q6.",
+      "row": "6",
+      "rect": [
+        0.0461997,
+        0.382926,
+        0.8281172,
+        0.4959263
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "ba5d76dfa32c",
+      "role": "s",
+      "page": 1,
+      "tag": "2",
+      "label": "2",
+      "maximum": null,
+      "read": "Q2.",
+      "row": "2",
+      "rect": [
+        0.0471932,
+        0.4959263,
+        0.4838549,
+        0.6043216
+      ],
+      "review": [],
+      "checked": false
+    },
+    {
+      "id": "cbfbe61be74a",
+      "role": "s",
+      "page": 1,
+      "tag": "4",
+      "label": "4",
+      "maximum": null,
+      "read": "Q4 \u00b7 Q4.",
+      "row": "4",
+      "rect": [
+        0.0566319,
+        0.6043216,
+        0.5832091,
+        0.7144881
+      ],
+      "review": [],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 2013,
+      "h": 2823,
+      "photo": true,
+      "notes": [
+        "Slight tilt corrected"
+      ],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 3.625
+}

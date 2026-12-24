@@ -1,0 +1,247 @@
+{
+  "tags": [
+    "2",
+    "4",
+    "3",
+    "6",
+    "5",
+    "8",
+    "1",
+    "7"
+  ],
+  "passed": [
+    "2",
+    "4",
+    "3",
+    "6",
+    "5",
+    "8",
+    "1",
+    "7"
+  ],
+  "scores": {
+    "2": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "4": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "3": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "6": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "5": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "8": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "1": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "7": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "74ee6eed9fa0",
+      "role": "s",
+      "page": 1,
+      "tag": "2",
+      "label": "2",
+      "maximum": null,
+      "read": "Q2. \u00b7 Q2. 2H2 + 02 \u00b7 Q2. 2H2+02",
+      "row": "2",
+      "rect": [
+        0.0416873,
+        0.0439093,
+        0.3578164,
+        0.1543909
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "d9e38209c3c9",
+      "role": "s",
+      "page": 1,
+      "tag": "4",
+      "label": "4",
+      "maximum": null,
+      "read": "Q4. \u00b7 Q4. Trad",
+      "row": "4",
+      "rect": [
+        0.0362283,
+        0.259915,
+        0.3305211,
+        0.3703966
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "ba9469923286",
+      "role": "s",
+      "page": 1,
+      "tag": "3",
+      "label": "3",
+      "maximum": null,
+      "read": "Q3. \u00b7 Q3. Force",
+      "row": "3",
+      "rect": [
+        0.0322581,
+        0.4766289,
+        0.301737,
+        0.5878187
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "6f592bea77c1",
+      "role": "s",
+      "page": 1,
+      "tag": "6",
+      "label": "6",
+      "maximum": null,
+      "read": "Q6. \u00b7 Q6. Roots",
+      "row": "6",
+      "rect": [
+        0.0223325,
+        0.6905099,
+        0.3230769,
+        0.8013456
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "b5f5ccf7eef3",
+      "role": "s",
+      "page": 1,
+      "tag": "5",
+      "label": "5",
+      "maximum": null,
+      "read": "Q5. \u00b7 Q5. x + 6 = 14 \u00b7 Q5.x+6=14",
+      "row": "5",
+      "rect": [
+        0.5270471,
+        0.0456799,
+        0.7493797,
+        0.1533286
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "78b3c7535b1f",
+      "role": "s",
+      "page": 1,
+      "tag": "8",
+      "label": "8",
+      "maximum": null,
+      "read": "Q8. \u00b7 Q8. A metap \u00b7 Q8. A metat",
+      "row": "8",
+      "rect": [
+        0.5210918,
+        0.259915,
+        0.8540943,
+        0.3746459
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "e8365d9946e9",
+      "role": "s",
+      "page": 1,
+      "tag": "1",
+      "label": "1",
+      "maximum": null,
+      "read": "Q1. \u00b7 Q1. Area = b \u00b7 Q1. Area =k",
+      "row": "1",
+      "rect": [
+        0.5176179,
+        0.4716714,
+        0.8074442,
+        0.5853399
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "249379c5129b",
+      "role": "s",
+      "page": 1,
+      "tag": "7",
+      "label": "7",
+      "maximum": null,
+      "read": "Q7. \u00b7 Q7. The ri",
+      "row": "7",
+      "rect": [
+        0.5101737,
+        0.6890935,
+        0.8119107,
+        0.8013456
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 2015,
+      "h": 2824,
+      "photo": true,
+      "notes": [
+        "Slight tilt corrected"
+      ],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 2.984000000054948
+}

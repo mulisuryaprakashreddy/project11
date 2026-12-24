@@ -1,0 +1,245 @@
+{
+  "tags": [
+    "17",
+    "12",
+    "18",
+    "13",
+    "14",
+    "11",
+    "15",
+    "16"
+  ],
+  "passed": [
+    "17",
+    "12",
+    "18",
+    "13",
+    "14",
+    "11",
+    "15",
+    "16"
+  ],
+  "scores": {
+    "17": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "12": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "18": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "13": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "14": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "11": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "15": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "16": [
+      [
+        1.0,
+        1.0
+      ]
+    ]
+  },
+  "regions": [
+    {
+      "id": "6eae46e38ebc",
+      "role": "s",
+      "page": 1,
+      "tag": "17",
+      "label": "17",
+      "maximum": null,
+      "read": "(17) \u00b7 (17)\u00d7+6=14",
+      "row": "17",
+      "rect": [
+        0.0181818,
+        0.0475,
+        0.2732323,
+        0.1575
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "b8fb7f884695",
+      "role": "s",
+      "page": 1,
+      "tag": "12",
+      "label": "12",
+      "maximum": null,
+      "read": "(12) \u00b7 (12)2H2+02 \u00b7 (12)2H2+O2",
+      "row": "12",
+      "rect": [
+        0.0146465,
+        0.2628571,
+        0.3722222,
+        0.3792857
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "297d3b2aa0f9",
+      "role": "s",
+      "page": 1,
+      "tag": "18",
+      "label": "18",
+      "maximum": null,
+      "read": "(18) \u00b7 (18) Ame \u00b7 (18)Ame",
+      "row": "18",
+      "rect": [
+        0.0257576,
+        0.4803571,
+        0.3808081,
+        0.5975
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "e040acb82848",
+      "role": "s",
+      "page": 1,
+      "tag": "13",
+      "label": "13",
+      "maximum": null,
+      "read": "(13) \u00b7 (13)Area = b \u00b7 (13)Area= b",
+      "row": "13",
+      "rect": [
+        0.0277778,
+        0.6975,
+        0.379798,
+        0.8167857
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "796f5204cdf9",
+      "role": "s",
+      "page": 1,
+      "tag": "14",
+      "label": "14",
+      "maximum": null,
+      "read": "(14) \u00b7 (14) The river ",
+      "row": "14",
+      "rect": [
+        0.5252525,
+        0.0510714,
+        0.8616162,
+        0.1678571
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "bad52c78fb05",
+      "role": "s",
+      "page": 1,
+      "tag": "11",
+      "label": "11",
+      "maximum": null,
+      "read": "(11) \u00b7 (11) Roots",
+      "row": "11",
+      "rect": [
+        0.5318182,
+        0.2696429,
+        0.8616162,
+        0.3821429
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "3cc36adfb27d",
+      "role": "s",
+      "page": 1,
+      "tag": "15",
+      "label": "15",
+      "maximum": null,
+      "read": "(15) \u00b7 (15) Force \u00b7 (15) Force:",
+      "row": "15",
+      "rect": [
+        0.5242424,
+        0.4871429,
+        0.8217172,
+        0.5975
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    },
+    {
+      "id": "0d1c3473e1f0",
+      "role": "s",
+      "page": 1,
+      "tag": "16",
+      "label": "16",
+      "maximum": null,
+      "read": "(16) \u00b7 (16) Trade",
+      "row": "16",
+      "rect": [
+        0.509596,
+        0.7021429,
+        0.8747475,
+        0.8246429
+      ],
+      "review": [
+        "Check column boundary"
+      ],
+      "checked": false
+    }
+  ],
+  "pages": [
+    {
+      "w": 1980,
+      "h": 2800,
+      "photo": true,
+      "notes": [],
+      "angle": 0,
+      "page": 1
+    }
+  ],
+  "seconds": 3.875
+}
